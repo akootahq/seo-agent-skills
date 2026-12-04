@@ -37,7 +37,7 @@ curl -sS -H "x-treg-token: $TREG_TOKEN" -H "Content-Type: application/json" -X P
   the values in their place, and never print them.
 - A name with an apostrophe breaks the single quotes. Write the body to a
   file instead, for example `.agents/data/2026-11-24-find-01-request.json`,
-  and pass `-d @.agents/data/2026-11-24-find-01-request.json`.
+  and pass `-d @- < .agents/data/2026-11-24-find-01-request.json`: curl reads the body from the file.
 - Name each file with the date (today's), what it holds, and the grid row
   and column or a number, so a later run does not overwrite it.
 

@@ -6,9 +6,11 @@ settle.
 
 ## 0.2.6 (4 December 2026)
 
-- The Agent Number 10 connection is set in one file, `.mcp.json`, that
-  Claude Code and Codex both read. Nothing changes for anyone using the
-  plugin: the same server, signed in the same way.
+- The Agent Number 10 connection is set in each plugin manifest, for Claude
+  Code and for Codex, instead of a separate `mcp.json`. Nothing changes for
+  anyone using the plugin: the same server, signed in the same way.
+- The data skills that send a request body from a file now pass it as
+  `-d @- < file`, which reads the same file.
 
 ## 0.2.5 (27 November 2026)
 

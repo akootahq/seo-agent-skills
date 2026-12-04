@@ -25,5 +25,10 @@
     "agent-skills"
   ],
   "skills": "./skills",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": {
+    "agentnumber10": {
+      "type": "http",
+      "url": "https://app.agentnumber10.com/mcp"
+    }
+  }
 }

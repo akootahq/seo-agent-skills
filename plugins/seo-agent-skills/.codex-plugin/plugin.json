@@ -41,7 +41,22 @@
     "logo": "./.claude-plugin/icon.png",
     "supportURL": "https://github.com/akootahq/seo-agent-skills/issues"
   },
-  "mcpServers": "./.mcp.json",
+  "mcpServers": {
+    "agentnumber10": {
+      "type": "streamable-http",
+      "url": "https://app.agentnumber10.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  },
   "extensions": {
     "com.openai": {
       "review": {

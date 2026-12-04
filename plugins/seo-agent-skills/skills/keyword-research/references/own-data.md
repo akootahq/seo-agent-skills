@@ -39,7 +39,7 @@ curl -sS -H "x-treg-token: $TREG_TOKEN" -H "Content-Type: application/json" -X P
   and never print them.
 - A keyword with an apostrophe breaks the single quotes. Write the body to a
   file instead, for example `.agents/data/2026-11-24-ideas-01-request.json`,
-  and pass `-d @.agents/data/2026-11-24-ideas-01-request.json`.
+  and pass `-d @- < .agents/data/2026-11-24-ideas-01-request.json`: curl reads the body from the file.
 - Name each file with the date (today's), what it holds and a number, so a
   later run does not overwrite it.
 
