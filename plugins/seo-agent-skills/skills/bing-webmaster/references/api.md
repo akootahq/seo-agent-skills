@@ -45,7 +45,7 @@ curl -sS -G https://ssl.bing.com/webmaster/api.svc/json/GetUrlInfo --data-urlenc
 **Submitting.** A POST, with the key in the address and the body in a file:
 
 ```sh
-curl -sS -X POST "https://ssl.bing.com/webmaster/api.svc/json/SubmitUrlBatch?apikey=$BING_WEBMASTER_API_KEY" -H "Content-Type: application/json; charset=utf-8" -d @.agents/data/bing/2026-11-24-submit-request.json -o .agents/data/bing/2026-11-24-submit.json
+curl -sS -X POST "https://ssl.bing.com/webmaster/api.svc/json/SubmitUrlBatch?apikey=$BING_WEBMASTER_API_KEY" -H "Content-Type: application/json; charset=utf-8" -d @- -o .agents/data/bing/2026-11-24-submit.json < .agents/data/bing/2026-11-24-submit-request.json
 ```
 
 with `.agents/data/bing/2026-11-24-submit-request.json` holding:

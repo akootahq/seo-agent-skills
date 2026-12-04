@@ -4,6 +4,16 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.6 (4 December 2026)
+
+- The Agent Number 10 connection is set in each plugin manifest, for Claude
+  Code and for Codex, instead of a separate `mcp.json`. Nothing changes for
+  anyone using the plugin: the same server, signed in the same way. Codex
+  finds the OAuth sign-in from the server, so its manifest no longer
+  declares it.
+- The data skills that send a request body from a file now pass it as
+  `-d @- < file`, which reads the same file.
+
 ## 0.2.5 (27 November 2026)
 
 - The ChatGPT and Codex plugin listing now carries its review details: five
