@@ -8,7 +8,9 @@ settle.
 
 - The Agent Number 10 connection is set in each plugin manifest, for Claude
   Code and for Codex, instead of a separate `mcp.json`. Nothing changes for
-  anyone using the plugin: the same server, signed in the same way.
+  anyone using the plugin: the same server, signed in the same way. Codex
+  finds the OAuth sign-in from the server, so its manifest no longer
+  declares it.
 - The data skills that send a request body from a file now pass it as
   `-d @- < file`, which reads the same file.
 

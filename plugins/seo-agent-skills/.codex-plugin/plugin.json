@@ -43,18 +43,8 @@
   },
   "mcpServers": {
     "agentnumber10": {
-      "type": "streamable-http",
-      "url": "https://app.agentnumber10.com/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "type": "http",
+      "url": "https://app.agentnumber10.com/mcp"
     }
   },
   "extensions": {
