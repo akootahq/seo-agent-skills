@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "agentnumber10": {
-      "type": "streamable-http",
+      "type": "http",
       "url": "https://app.agentnumber10.com/mcp",
       "extensions": {
         "com.openai": {
