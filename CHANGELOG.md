@@ -4,6 +4,13 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.7 (15 December 2026)
+
+- The plugin folder holds text files only. Its icon moved to
+  `assets/plugin-icon.png`, because the Claude plugin directory now refuses
+  images it cannot check inside a plugin. Each directory listing carries
+  the icon instead, so the skills and the connection are unchanged.
+
 ## 0.2.6 (4 December 2026)
 
 - The Agent Number 10 connection is set in each plugin manifest, for Claude
