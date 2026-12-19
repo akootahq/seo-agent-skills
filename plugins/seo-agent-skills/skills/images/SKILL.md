@@ -34,9 +34,8 @@ because many sites and image services pick the format from it:
 curl -sSL -A "Mozilla/5.0 (compatible; seo-agent-skills/0.2; +https://github.com/akootahq/seo-agent-skills)" -H "Accept: image/avif,image/webp,image/apng,image/*,*/*;q=0.8" -D .agents/audits/raw/img-home-hero.headers -o .agents/audits/raw/img-home-hero.bin https://example.com/images/hero.jpg
 ```
 
-- Write each command on one line, as above: no shell variables, no pipes, no
-  `tee`, no `-w` format strings. Agents that run unattended often allow
-  `curl` but block anything that looks like more than one command.
+- Write each request as a single `curl` command on one line, as above, saving
+  to files, and read the saved files in a separate step.
 - One request per second at most, pages and images together. Read only
   public pages. Never log in, never submit forms.
 - If the site refuses a request (403, 429, a bot challenge or a login wall),

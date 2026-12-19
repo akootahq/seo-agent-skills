@@ -1,6 +1,6 @@
 {
   "name": "an10-seo-skills",
-  "version": "0.2.6",
+  "version": "0.2.7",
   "description": "SEO and AI search (AEO/GEO) audits that end in a pull request, with each fix checked on the live site. Connect Agent Number 10 to see what the major AI assistants say about you, before and after.",
   "author": {
     "name": "Agent Number 10",
@@ -37,8 +37,6 @@
       "Run an SEO audit of my site and list what to fix first.",
       "Check whether my site is ready for AI search."
     ],
-    "composerIcon": "./.claude-plugin/icon.png",
-    "logo": "./.claude-plugin/icon.png",
     "supportURL": "https://github.com/akootahq/seo-agent-skills/issues"
   },
   "mcpServers": {

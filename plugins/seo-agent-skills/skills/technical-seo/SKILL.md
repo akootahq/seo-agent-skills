@@ -35,9 +35,8 @@ not create the folder, and without it the first download fails.
   code and `Location`, so it shows the whole redirect chain. `--max-redirs 10`
   ends a loop after ten hops; curl then stops with "Maximum (10) redirects
   followed".
-- Write each command on one line, as above: no shell variables, no pipes, no
-  `tee`, no `-w` format strings. Agents that run unattended often allow
-  `curl` but block anything that looks like more than one command.
+- Write each request as a single `curl` command on one line, as above, saving
+  to files, and read the saved files in a separate step.
 - One request per second at most. Read only public pages. Never log in, never
   submit forms.
 - `-sS` keeps errors visible. A certificate error is the site's own problem:
