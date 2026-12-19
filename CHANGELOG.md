@@ -10,6 +10,12 @@ settle.
   `assets/plugin-icon.png`, because the Claude plugin directory now refuses
   images it cannot check inside a plugin. Each directory listing carries
   the icon instead, so the skills and the connection are unchanged.
+- Seven skills that fetch pages (images, international-seo, page-check,
+  schema, seo-audit, site-architecture and technical-seo) word their
+  one-line `curl` rule more plainly: one command per request, saving to
+  files, then read the files. The directory's check had read the old
+  wording as a command that downloads code and runs it. What the skills do
+  is unchanged.
 
 ## 0.2.6 (4 December 2026)
 

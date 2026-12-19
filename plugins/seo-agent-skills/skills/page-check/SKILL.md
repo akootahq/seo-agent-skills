@@ -27,9 +27,8 @@ not create the folder, and without it the first download fails.
 
 - Name the files after the page's path: `page-home` for `/`,
   `page-blog-launch` for `/blog/launch`.
-- Write each command on one line, as above: no shell variables, no pipes, no
-  `tee`, no `-w` format strings. Agents that run unattended often allow
-  `curl` but block anything that looks like more than one command.
+- Write each request as a single `curl` command on one line, as above, saving
+  to files, and read the saved files in a separate step.
 - One request per second at most. Read only public pages. Never log in, never
   submit forms.
 - Then fetch `/robots.txt` from the same host. Fetch anything else only when a

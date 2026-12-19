@@ -31,9 +31,8 @@ curl -sSL --max-redirs 10 -A "Mozilla/5.0 (compatible; seo-agent-skills/0.2; +ht
 Run `mkdir -p .agents/audits/raw` once before the first request: curl does
 not create the folder, and without it the first download fails.
 
-- Write each command on one line, as above: no shell variables, no pipes, no
-  `tee`, no `-w` format strings. Agents that run unattended often allow
-  `curl` but block anything that looks like more than one command.
+- Write each request as a single `curl` command on one line, as above, saving
+  to files, and read the saved files in a separate step.
 - One request per second at most. Read only public pages. Never log in, never
   submit forms.
 - Send no `Accept-Language` header except in the redirect test in step 6.
