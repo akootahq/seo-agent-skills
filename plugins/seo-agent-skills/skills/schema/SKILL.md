@@ -196,9 +196,9 @@ per page, built only from facts the page shows:
 5. **Link the entities.** Put a page's entities in one `@graph` and connect
    them by `@id`, so an article's `publisher` is the same organisation the
    home page describes.
-6. **Check it parses.** Save each block as a file and parse it, for example
-   `python3 -m json.tool .agents/audits/raw/schema-build-time.json`. A block
-   that does not parse is not ready.
+6. **Check it parses.** Save each block as a `.json` file under
+   `.agents/audits/` and check that it parses as JSON. A block that does not
+   parse is not ready.
 
 An article page, as an example:
 
