@@ -4,6 +4,14 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.8 (20 December 2026)
+
+- The schema skill's "check it parses" step no longer names a `python3`
+  command on a file in the folder where pages are saved. The Claude plugin
+  directory read that, next to the `curl` that saves pages there, as a
+  command that downloads code and runs it. The step still asks for each
+  block to be saved as a `.json` file and checked before it ships.
+
 ## 0.2.7 (15 December 2026)
 
 - The plugin folder holds text files only. Its icon moved to
