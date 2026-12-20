@@ -4,6 +4,14 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.9 (20 December 2026)
+
+- The schema skill names the markers to search for (JSON-LD, microdata and
+  RDFa) instead of giving a `grep` command to run on the saved page. It was
+  the only shell command in the skills run on a fetched file, and the
+  Claude plugin directory's check still read the skill as one that
+  downloads code and runs it. The search and what it finds are unchanged.
+
 ## 0.2.8 (20 December 2026)
 
 - The schema skill's "check it parses" step no longer names a `python3`

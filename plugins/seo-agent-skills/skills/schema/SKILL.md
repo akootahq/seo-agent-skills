@@ -56,15 +56,13 @@ how many of its crawled pages carry schema; say which date that is from.
 
 ## 3. Find it in all three formats
 
-Search each saved page for the markers of all three formats at once:
+Search each saved page, case-insensitively, for the markers of all three
+formats: `application/ld+json` (JSON-LD), `itemscope` and `itemtype`
+(microdata), and `typeof` and `vocab` (RDFa).
 
-```sh
-grep -o -i -E 'application/ld\+json|itemscope|itemtype="[^"]*"|typeof="[^"]*"|vocab="[^"]*"' .agents/audits/raw/home.html
-```
-
-This is a first pass: attributes written with single quotes or none slip past
-it, so read the HTML itself before saying a format is absent. Then read each
-one where it sits:
+This is a first pass: markup written unusually can slip past a text search,
+so read the HTML itself before saying a format is absent. Then read each one
+where it sits:
 
 - **JSON-LD**: every `<script type="application/ld+json">`, in the `<head>`
   or the `<body>`. Parse each block as JSON. A block can hold one object, an
@@ -161,10 +159,10 @@ For each entity, check the properties listed for its type in
 - **Links that load**: fetch the `url`, `logo` and `image` values of the
   site-wide entities and a sample of the rest, politely, and check they return
   200 (`curl -sSI` with the skills' user agent, saving the headers under
-  `.agents/audits/raw/`; for the logo, fetch the image and read its size, for
-  example with `file`). Some servers answer a HEAD request with 404, 405 or
-  501 for a file that loads: before calling one broken, fetch it once with a
-  GET (`-D` and `-o`) and judge that answer. `sameAs` links should be the
+  `.agents/audits/raw/`; for the logo, fetch the image and read its size).
+  Some servers answer a HEAD request with 404, 405 or 501 for a file that
+  loads: before calling one broken, fetch it once with a GET (`-D` and `-o`)
+  and judge that answer. `sameAs` links should be the
   brand's own profiles, not the home page of a network. Many networks refuse
   automated requests; a refusal there is "could not check", not a broken
   link.
