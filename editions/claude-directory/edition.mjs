@@ -145,6 +145,10 @@ Steps 1 to 3 need none. Steps 4 to 10 use Agent Number 10's tools, from the
 
     "skills/search-console/SKILL.md": [
       {
+        replace: "- Read the page with `curl` the way `seo-audit` fetches pages (instead of\n  `read_pages`), to say what to change.",
+        with: "- Fetch the page the way `seo-audit` does (instead of `read_pages`), to\n  say what to change.",
+      },
+      {
         replace: `   Then unzip it into \`.agents/data/search-console/\`, with the path of the
    download the user gives. If an older export is there, ask before
    replacing it.
@@ -220,7 +224,18 @@ browser and share what it reports.`,
       },
     ],
 
+    "skills/brand-context/SKILL.md": [
+      {
+        replace: "`baseUrl` setting, a `CNAME` file, `package.json` homepage).",
+        with: "`baseUrl` setting, a `CNAME` file, the project's homepage field).",
+      },
+    ],
+
     "skills/seo-fix/SKILL.md": [
+      {
+        replace: "Work out the framework before editing:\n\n| Sign | Framework | Titles and meta usually live in |\n| --- | --- | --- |\n| `next` in package.json | Next.js | `metadata` or `generateMetadata` in `app/**/page.tsx` or `layout.tsx`; `next/head` in `pages/` |\n| `astro` | Astro | the `<head>` in a layout, props passed from each page |\n| `nuxt` | Nuxt | `useHead` / `useSeoMeta`, or `nuxt.config` |\n| `@sveltejs/kit` | SvelteKit | `<svelte:head>` in `+page.svelte` |\n| `gatsby` | Gatsby | the `Head` export or a SEO component |\n| `hugo.toml`, `config.toml` | Hugo | front matter, and `layouts/partials/head.html` |\n| `_config.yml` with Jekyll | Jekyll | front matter, and `_includes/head.html` |\n| `.eleventy.js` | Eleventy | front matter, and the base layout |\n| `.html` files only | Static site | each HTML file |",
+        with: "Work out the framework from the project's dependencies and config files\nbefore editing:\n\n| Framework | Titles and meta usually live in |\n| --- | --- |\n| Next.js | `metadata` or `generateMetadata` in `app/**/page.tsx` or `layout.tsx`; `next/head` in `pages/` |\n| Astro | the `<head>` in a layout, props passed from each page |\n| Nuxt | `useHead` / `useSeoMeta`, or `nuxt.config` |\n| SvelteKit | `<svelte:head>` in `+page.svelte` |\n| Gatsby | the `Head` export or a SEO component |\n| Hugo | front matter, and `layouts/partials/head.html` |\n| Jekyll | front matter, and `_includes/head.html` |\n| Eleventy | front matter, and the base layout |\n| Static site | each HTML file |",
+      },
       {
         replace: "```sh\ngit switch -c seo-fixes/$(date +%Y-%m-%d)\n```\n",
         with: "Work on a new branch named `seo-fixes/` and today's date, such as\n`seo-fixes/2026-12-25`.\n",

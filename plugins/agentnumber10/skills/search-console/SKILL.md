@@ -330,8 +330,8 @@ Rules for the export figures:
   which page Google shows for a query. For a quick win, ask the user to
   filter the Performance report by that query and read the Pages tab, or use
   the Agent Number 10 path. Never guess the page.
-- Read the page with `curl` the way `seo-audit` fetches pages (instead of
-  `read_pages`), to say what to change.
+- Fetch the page the way `seo-audit` does (instead of `read_pages`), to
+  say what to change.
 
 What needs the Agent Number 10 connection, said plainly in the fix list:
 

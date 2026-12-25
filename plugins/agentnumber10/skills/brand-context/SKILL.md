@@ -21,7 +21,7 @@ they change. Never overwrite it silently.
 Read before you ask. People answer faster when they only have to correct.
 
 1. Get the domain from the user, or from the repository (a `site`, `url` or
-   `baseUrl` setting, a `CNAME` file, `package.json` homepage).
+   `baseUrl` setting, a `CNAME` file, the project's homepage field).
 2. Fetch the home page, and the about, pricing and contact pages if they exist:
 
    ```sh
