@@ -66,18 +66,16 @@ and tests, whichever exist.
 
 ## 4. Branch, commits, pull request
 
-```sh
-git switch -c seo-fixes/$(date +%Y-%m-%d)
-```
+Work on a new branch named `seo-fixes/` and today's date, such as
+`seo-fixes/2026-12-25`.
 
 - One commit per finding, or per group of findings fixed in one place. The
   message says what changed: `fix(seo): add meta descriptions to pricing and about`.
 - The pull request lists each finding with its ID, the files changed, and its
   `Passes when` check, so the reviewer and `verify-fix` use the same test.
 - Ask before pushing. Pushing and opening a pull request change a shared
-  repository. With the user's go, push and open it with `gh pr create` if the
-  GitHub CLI is available; otherwise push the branch and give the user the
-  link to open the pull request.
+  repository. With the user's go, push the branch and open the pull request, or
+  give the user the link to open it.
 
 ## 5. After it is live
 

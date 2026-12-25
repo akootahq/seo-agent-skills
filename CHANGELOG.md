@@ -4,6 +4,18 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.11 (25 December 2026)
+
+- The Claude directory edition (`plugins/agentnumber10`) holds fewer
+  commands in its text, since the directory's check for new plugins
+  refused 0.2.10 for them: the Search Console export is extracted as
+  described in words, `seo-fix` names its branch without a shell
+  variable and opens the pull request without naming a command-line
+  tool, and the markets table lists location codes only (`add_site`
+  takes the language from the market). The main plugin is unchanged.
+  The edition's build now also fails on shell variables and on archive
+  or command-line tool commands.
+
 ## 0.2.10 (25 December 2026)
 
 - A second plugin, `agentnumber10` in `plugins/agentnumber10`, for the

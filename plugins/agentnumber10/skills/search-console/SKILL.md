@@ -39,17 +39,9 @@ Check in this order, and take the first that applies:
       `Queries.csv`, `Pages.csv`, `Countries.csv`, `Devices.csv`,
       `Dates.csv` and others.
 
-   Then unzip it into `.agents/data/search-console/`, with the path of the
-   download the user gives. If an older export is there, ask before
-   replacing it.
-
-   ```sh
-   mkdir -p .agents/data/search-console
-   ```
-
-   ```sh
-   unzip -o ~/Downloads/<the export>.zip -d .agents/data/search-console/
-   ```
+   Then extract the ZIP into `.agents/data/search-console/` (create the
+   folder first), from the path of the download the user gives. If an older
+   export is there, ask before replacing it.
 
    Then follow "From a Search Console export" below.
 
