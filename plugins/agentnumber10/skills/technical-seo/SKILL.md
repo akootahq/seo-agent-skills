@@ -31,16 +31,16 @@ curl -sSL --max-redirs 10 -A "Mozilla/5.0 (compatible; seo-agent-skills/0.2; +ht
 Run `mkdir -p .agents/audits/raw` once before the first request: curl does
 not create the folder, and without it the first download fails.
 
-- With `-L`, the headers file holds every hop in order, each with its status
-  code and `Location`, so it shows the whole redirect chain. `--max-redirs 10`
-  ends a loop after ten hops; curl then stops with "Maximum (10) redirects
-  followed".
+- The command follows redirects, so the headers file holds every hop in
+  order, each with its status code and `Location`, and shows the whole
+  redirect chain. It stops a redirect loop after ten hops, with "Maximum (10)
+  redirects followed".
 - Write each request as a single `curl` command on one line, as above, saving
   to files, and read the saved files in a separate step.
 - One request per second at most. Read only public pages. Never log in, never
   submit forms.
-- `-sS` keeps errors visible. A certificate error is the site's own problem:
-  browsers and crawlers get it too.
+- The command keeps errors visible. A certificate error is the site's own
+  problem: browsers and crawlers get it too.
 
 ## 2. Rule out two things before judging a page
 
@@ -120,8 +120,8 @@ pages from: each host and protocol has its own file.
   crawling the site: high. A refusal is "could not check".
 - **Rules.** A crawler follows only the most specific group that names it,
   else `User-agent: *`. Inside a group the longest matching rule wins, and
-  `Allow` wins a tie. `*` matches anything, `$` ends a path, and paths are
-  case-sensitive.
+  `Allow` wins a tie. an asterisk matches anything, a dollar sign ends a
+  path, and paths are case-sensitive.
 - **Report:** `Disallow: /` for all crawlers on a live site (high); priority
   pages or sitemap URLs that are disallowed (high); CSS, JavaScript or image
   paths that are disallowed, which stops Google rendering the page as people
@@ -189,11 +189,12 @@ they conflict are listed in
 - `<meta http-equiv="refresh">` and JavaScript redirects work, but more slowly
   and less reliably than a server redirect;
 - internal links on the audited pages point at final URLs, not at URLs that
-  redirect. Request each distinct internal link on the audited pages once,
-  up to 50, with `curl -sSI` and no `-L`, and count the ones that redirect.
-  Some servers answer a HEAD request with 404, 405 or 501 for a page that
-  loads: fetch any such link once with a GET (`-D` and `-o`, no `-L`)
-  before calling it broken.
+  redirect. Request only the headers of each distinct internal link on the
+  audited pages once, up to 50, without following redirects, and count the
+  ones that redirect. Some servers answer a headers-only (HEAD) request with
+  404, 405 or 501 for a page that loads: fetch any such link once in full,
+  saving its headers and body, still without following redirects, before
+  calling it broken.
 
 **Canonicals.** Each page has one canonical, in the `<head>` (a canonical in
 the `<body>` is ignored) or in a `Link: <...>; rel="canonical"` header, and
