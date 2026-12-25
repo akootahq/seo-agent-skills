@@ -4,6 +4,14 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.13 (26 December 2026)
+
+- The Claude directory edition's `technical-seo` describes its fetch
+  options in words: following redirects with a cap of ten hops, keeping
+  errors visible, and the headers-only check of internal links. The
+  robots.txt wildcards are named rather than written as symbols. The
+  fetch commands themselves are unchanged, and so is the main plugin.
+
 ## 0.2.12 (25 December 2026)
 
 - The Claude directory edition names no packages: `seo-fix` lists

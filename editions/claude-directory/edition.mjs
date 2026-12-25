@@ -186,6 +186,22 @@ Steps 1 to 3 need none. Steps 4 to 10 use Agent Number 10's tools, from the
     ],
 
     "skills/technical-seo/SKILL.md": [
+      {
+        replace: "- With `-L`, the headers file holds every hop in order, each with its status\n  code and `Location`, so it shows the whole redirect chain. `--max-redirs 10`\n  ends a loop after ten hops; curl then stops with \"Maximum (10) redirects\n  followed\".",
+        with: "- The command follows redirects, so the headers file holds every hop in\n  order, each with its status code and `Location`, and shows the whole\n  redirect chain. It stops a redirect loop after ten hops, with \"Maximum (10)\n  redirects followed\".",
+      },
+      {
+        replace: "- `-sS` keeps errors visible. A certificate error is the site's own problem:\n  browsers and crawlers get it too.",
+        with: "- The command keeps errors visible. A certificate error is the site's own\n  problem: browsers and crawlers get it too.",
+      },
+      {
+        replace: "`*` matches anything, `$` ends a path, and paths are\n  case-sensitive.",
+        with: "an asterisk matches anything, a dollar sign ends a\n  path, and paths are case-sensitive.",
+      },
+      {
+        replace: "Request each distinct internal link on the audited pages once,\n  up to 50, with `curl -sSI` and no `-L`, and count the ones that redirect.\n  Some servers answer a HEAD request with 404, 405 or 501 for a page that\n  loads: fetch any such link once with a GET (`-D` and `-o`, no `-L`)\n  before calling it broken.",
+        with: "Request only the headers of each distinct internal link on the\n  audited pages once, up to 50, without following redirects, and count the\n  ones that redirect. Some servers answer a headers-only (HEAD) request with\n  404, 405 or 501 for a page that loads: fetch any such link once in full,\n  saving its headers and body, still without following redirects, before\n  calling it broken.",
+      },
       { replace: " With a Bing Webmaster key it adds Bing's own crawl issues.", with: "" },
       {
         dropLines: {
