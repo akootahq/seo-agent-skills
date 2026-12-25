@@ -46,7 +46,7 @@ account: they read your site's public pages.
 
 ## What the plugin runs, sends and fetches
 
-- The audit and fix skills run in Claude, on your machine. They fetch your
+- The audit and fix skills run in your Claude session. They fetch your
   site's public pages with one recognisable user agent, at most one request
   a second, and save them under `.agents/audits/raw/`. They never log in
   and never submit forms.
@@ -58,11 +58,11 @@ account: they read your site's public pages.
   are read only once you connect them in the Agent Number 10 app. Every
   lookup that uses your plan's allowance asks first.
 - `search-console` can read a Search Console export you download instead.
-  It reads the files on your machine and sends nothing.
+  It reads the files you saved and sends nothing.
 - `seo-fix` changes files in your repository on a branch, one commit per
   fix, and asks before it pushes. `client-report` asks before it shares a
   report link.
-- Nothing else leaves your machine. The plugin asks for no keys, installs
+- Nothing else is sent anywhere. The plugin asks for no keys, installs
   nothing, and changes no settings outside your project.
 
 Privacy policy: https://agentnumber10.com/privacy
