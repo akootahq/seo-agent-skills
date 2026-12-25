@@ -104,6 +104,10 @@ const TRIGGERS = [
   [/dataforseo|\btreg\b|ahrefs|analytics-mcp/i, "names another data service to connect"],
   [/api\.dataforseo|treg\.to|api\.ahrefs|ssl\.bing\.com|googleapis\.com/i, "calls another service's API"],
   [/`bing-webmaster`/, "points to a skill the edition leaves out"],
+  // The directory's check for new plugins also holds shell variables,
+  // archive commands and command-line tools named in the text.
+  [/\$\(|\$[a-z_]{3,}\b/, "uses a shell variable"],
+  [/\bunzip\b|\btar -|\bgh (pr|repo|api)\b/, "names a command-line tool to run"],
 ];
 
 function build(outDir) {

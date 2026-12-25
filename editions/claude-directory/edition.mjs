@@ -42,7 +42,10 @@ export default {
     "skills/local-seo/references/own-data.md",
   ],
 
-  // Rewritten whole for the edition. sourceSha is the sha256 of the main
+  // Rewritten whole for the edition (markets.md drops the language column:
+  // add_site takes only the location code, and codes such as tr, vi and ar
+  // read as shell command names to the directory's check). sourceSha is the
+  // sha256 of the main
   // plugin's file the copy was written from: when that file changes, the
   // build fails until the copy is brought up to date and the hash with it.
   replaceFiles: {
@@ -53,6 +56,10 @@ export default {
     "skills/backlinks/SKILL.md": {
       from: "files/skills/backlinks/SKILL.md",
       sourceSha: "46608afa2a8ebfe9849ac032d3faf3f475df82a1d29786c20fad03bbe14f7d58",
+    },
+    "skills/ai-visibility/references/markets.md": {
+      from: "files/skills/ai-visibility/references/markets.md",
+      sourceSha: "dc37c3ae53b2d50a1c60a0edbcf704a776d9ce0e115bab9cc548b520dc9eeccc",
     },
     "skills/backlinks/references/calls.md": {
       from: "files/skills/backlinks/references/calls.md",
@@ -138,6 +145,24 @@ Steps 1 to 3 need none. Steps 4 to 10 use Agent Number 10's tools, from the
 
     "skills/search-console/SKILL.md": [
       {
+        replace: `   Then unzip it into \`.agents/data/search-console/\`, with the path of the
+   download the user gives. If an older export is there, ask before
+   replacing it.
+
+   \`\`\`sh
+   mkdir -p .agents/data/search-console
+   \`\`\`
+
+   \`\`\`sh
+   unzip -o ~/Downloads/<the export>.zip -d .agents/data/search-console/
+   \`\`\`
+`,
+        with: `   Then extract the ZIP into \`.agents/data/search-console/\` (create the
+   folder first), from the path of the download the user gives. If an older
+   export is there, ask before replacing it.
+`,
+      },
+      {
         replace:
           " It can add Bing's queries with a Bing Webmaster key, and organic visits from Google Analytics. For Bing on its own, use bing-webmaster; for new keyword ideas, keyword-research.",
         with: " It can add organic visits from Google Analytics, connected in Agent Number 10. For new keyword ideas, use keyword-research.",
@@ -196,6 +221,15 @@ browser and share what it reports.`,
     ],
 
     "skills/seo-fix/SKILL.md": [
+      {
+        replace: "```sh\ngit switch -c seo-fixes/$(date +%Y-%m-%d)\n```\n",
+        with: "Work on a new branch named `seo-fixes/` and today's date, such as\n`seo-fixes/2026-12-25`.\n",
+      },
+      {
+        replace:
+          "With the user's go, push and open it with `gh pr create` if the\n  GitHub CLI is available; otherwise push the branch and give the user the\n  link to open the pull request.",
+        with: "With the user's go, push the branch and open the pull request, or\n  give the user the link to open it.",
+      },
       {
         replace: "`cmp-`, `pseo-`, `llms-`, `local-`, `links-`, `gsc-` or `bing-`)",
         with: "`cmp-`, `pseo-`, `llms-`, `local-`, `links-` or `gsc-`)",

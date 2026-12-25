@@ -70,16 +70,8 @@ For `search-console` (and as known data for `content-refresh`,
    `Queries.csv`, `Pages.csv`, `Countries.csv`, `Devices.csv`, `Dates.csv`
    and others.
 
-Unzip it into `.agents/data/search-console/` (the user gives the path of the
-download):
-
-```sh
-mkdir -p .agents/data/search-console
-```
-
-```sh
-unzip -o ~/Downloads/<the export>.zip -d .agents/data/search-console/
-```
+Extract the ZIP into `.agents/data/search-console/` (create the folder
+first), from the path of the download the user gives.
 
 **Check:** list the folder and name the CSV files in it. The export holds
 the site's own search data: on a public repository, keep `.agents/data/` out
