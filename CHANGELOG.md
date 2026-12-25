@@ -6,6 +6,14 @@ settle.
 
 ## Unreleased
 
+- A second plugin, `agentnumber10` in `plugins/agentnumber10`, for the
+  Claude plugin directory: 25 of the skills with Agent Number 10 as their
+  only data source. It asks for no keys of the user's own, points to no
+  other plugin or server to install, and changes nothing outside the
+  project. `scripts/build-edition.mjs` builds it from the main plugin with
+  the changes in `editions/claude-directory`, and CI fails when the
+  edition is out of date or a skill it rewrote has changed. The main
+  plugin keeps every source.
 - `backlinks` runs on Agent Number 10 first, with its new `get_backlinks`
   tool: the profile, referring domains, new and lost links by month, the
   site's pages with broken links pointing at them, and the link gap by

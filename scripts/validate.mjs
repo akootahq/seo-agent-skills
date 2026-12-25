@@ -1,7 +1,9 @@
 /**
  * Checks the collection before it ships. No dependencies: `node scripts/validate.mjs`.
  *
- * - Every plugins/seo-agent-skills/skills/<name>/SKILL.md has front matter with a `name` equal to its
+ * - Every skills/<name>/SKILL.md in both plugins (plugins/seo-agent-skills,
+ *   and plugins/agentnumber10, the Claude directory edition built from it by
+ *   scripts/build-edition.mjs) has front matter with a `name` equal to its
  *   folder (lowercase words joined by hyphens, at most 64 characters) and a
  *   `description` of at most 1,024 characters, as the Agent Skills format
  *   requires.
@@ -9,7 +11,8 @@
  * - Every relative link in a Markdown file points to a file that exists.
  * - Text uses straight quotes and no long dashes.
  * - The plugin and marketplace manifests parse and agree on the version, and
- *   the marketplace description gives the right number of skills.
+ *   the marketplace description gives the right number of skills. The
+ *   edition's manifest has the same version.
  * - CHANGELOG.md has an entry for that version, which the release uses as
  *   its notes.
  * - The licence names its holder.
@@ -41,11 +44,15 @@ function frontMatter(text) {
   return fields;
 }
 
-// Skills.
+// Skills, in the plugin and in the edition built from it.
 const pluginDir = join(root, "plugins/seo-agent-skills");
-const skillsDir = join(pluginDir, "skills");
-const skills = readdirSync(skillsDir).filter((d) => statSync(join(skillsDir, d)).isDirectory());
-for (const skill of skills) {
+const editionDir = join(root, "plugins/agentnumber10");
+const skillFolders = (dir) => readdirSync(dir).filter((d) => statSync(join(dir, d)).isDirectory());
+const skills = skillFolders(join(pluginDir, "skills"));
+const allSkills = [pluginDir, editionDir].flatMap((dir) =>
+  skillFolders(join(dir, "skills")).map((skill) => ({ skillsDir: join(dir, "skills"), skill })),
+);
+for (const { skillsDir, skill } of allSkills) {
   const file = join(skillsDir, skill, "SKILL.md");
   if (!existsSync(file)) {
     fail(join(skillsDir, skill), "has no SKILL.md");
@@ -86,6 +93,10 @@ const market = JSON.parse(readFileSync(join(root, ".claude-plugin/marketplace.js
 if (plugin.version !== market.metadata?.version) {
   fail(join(pluginDir, ".claude-plugin"), `plugin ${plugin.version} and marketplace ${market.metadata?.version} versions differ`);
 }
+const edition = JSON.parse(readFileSync(join(editionDir, ".claude-plugin/plugin.json"), "utf8"));
+if (edition.version !== plugin.version) {
+  fail(join(editionDir, ".claude-plugin"), `edition ${edition.version} and plugin ${plugin.version} versions differ`);
+}
 // The Codex manifest and marketplace describe the same plugin.
 const codex = JSON.parse(readFileSync(join(pluginDir, ".codex-plugin/plugin.json"), "utf8"));
 for (const key of ["name", "version", "description"]) {
@@ -116,4 +127,4 @@ if (problems.length > 0) {
   console.error(problems.map((p) => `✗ ${p}`).join("\n"));
   process.exit(1);
 }
-console.log(`✓ ${skills.length} skills checked`);
+console.log(`✓ ${skills.length} skills checked, and ${allSkills.length - skills.length} in the edition`);
