@@ -6,6 +6,12 @@ settle.
 
 ## Unreleased
 
+- `backlinks` runs on Agent Number 10 first, with its new `get_backlinks`
+  tool: the profile, referring domains, new and lost links by month, the
+  site's pages with broken links pointing at them, and the link gap by
+  comparing referring domains. Agent Number 10 lists live links only, so
+  for the single lost links the skill says they are not listed; Ahrefs and
+  DataForSEO still give them.
 - Connecting a data source is now always the user's step. The six skills
   that use Agent Number 10 no longer tell the agent to run `claude mcp add`:
   with the plugin installed the server is already there and the user signs

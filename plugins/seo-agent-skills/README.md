@@ -46,7 +46,7 @@ Gemini and Google AI Overviews answer about you, before a fix and after it.
 | `bing-webmaster` | Your Bing Webmaster Tools data: Bing queries and pages, crawl issues, URL checks, inbound links, and submitting changed URLs after you agree | A free Bing Webmaster Tools key |
 | `keyword-research` | Keyword ideas, volume and difficulty for your market, what you already rank for, grouped by page | Agent Number 10, or your own DataForSEO, treg or Ahrefs |
 | `content-brief` | A brief for one query from what ranks, what AI answers say and cite, and your gaps | Agent Number 10, or your own DataForSEO, treg or Ahrefs (AI answers need Agent Number 10) |
-| `backlinks` | Referring domains, new and lost links, the link gap against competitors, and broken backlinks to reclaim | Your own Ahrefs or DataForSEO, or a free Bing key for your own inbound links |
+| `backlinks` | Referring domains, new and lost links, the link gap against competitors, and broken backlinks to reclaim | Agent Number 10, or your own Ahrefs or DataForSEO, or a free Bing key for your own inbound links |
 | `local-seo` | Your business listing, Maps results across an area, and name, address and phone across the site | Agent Number 10, or your own DataForSEO or treg (some checks need nothing) |
 | `client-report` | A client-ready AEO and SEO report, shared as a link that opens without a login | Agent Number 10 |
 
@@ -66,8 +66,9 @@ runs it.
   `https://app.agentnumber10.com/mcp`. Only the skills marked "Agent Number
   10" above use it, after you sign in. They send your domain and what they
   look up (questions you track, keyword seeds, business names and map
-  coordinates), read Search Console and Analytics only once you connect them
-  in Agent Number 10, and ask before any lookup that costs money.
+  coordinates, and for `backlinks`, your competitors' domains), read Search
+  Console and Analytics only once you connect them in Agent Number 10, and
+  ask before any lookup that costs money.
   `client-report` asks before it shares a report link.
 - With your own DataForSEO, treg or Ahrefs account instead,
   `keyword-research`, `content-brief`, `local-seo` and `backlinks` send the

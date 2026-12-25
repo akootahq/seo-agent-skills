@@ -11,6 +11,22 @@ The variables keep the credentials out of the command and out of the chat:
 never write the values in their place, never add `-v` or `--trace`, and
 never print them.
 
+## Agent Number 10
+
+One tool, `get_backlinks`, with `projectId` (from `list_sites`), `domain`
+(the site's or a competitor's) and a `view`. Each call is one live data
+lookup and needs `confirm: true` once the user agrees. The `referring_domains`,
+`links` and `pages` views list live links only.
+
+| Step | View | Inputs | What to read |
+| --- | --- | --- | --- |
+| 1. The profile | `summary` | `domain` | `backlinks`, `referringDomains`, `referringMainDomains`, `brokenBacklinks`, `rank`, `spamScore`; `null` means no links were found |
+| 2. Referring domains | `referring_domains` | `domain`, `limit` (up to 200) | per domain: `domain`, `rank`, `backlinks`, `dofollow`, `spamScore`, `firstSeen` |
+| 3. New and lost over time | `history` | `domain` | per month: `date`, `newBacklinks`, `lostBacklinks`, `backlinks`, `referringDomains` |
+| 3. The lost links themselves | not available | | say the single lost links are not listed |
+| 4. Broken backlinks | `pages` | `domain`, `limit` | the site's own URLs with `brokenBacklinks` above 0: `page`, `brokenBacklinks`, `referringDomains`; the linking pages are not listed, so group by `page` |
+| 5. Link gap | `referring_domains` once for the site and once per competitor | as step 2 | `domain`, `rank`, `backlinks` |
+
 ## Ahrefs
 
 Reference: https://docs.ahrefs.com/llms.txt and the Site Explorer and
