@@ -11,6 +11,11 @@ settle.
   the only shell command in the skills run on a fetched file, and the
   Claude plugin directory's check still read the skill as one that
   downloads code and runs it. The search and what it finds are unchanged.
+- Four more lines of the schema skill are reworded so no sentence about
+  fetching sits next to one about running something: JSON-LD added after
+  the page loads, the logo check (it now reads the size the markup or the
+  page gives instead of downloading the image), the two validators, and
+  checks that could not be done. What the skill checks is unchanged.
 
 ## 0.2.8 (20 December 2026)
 
