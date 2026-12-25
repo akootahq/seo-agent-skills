@@ -4,6 +4,20 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## Unreleased
+
+- Connecting a data source is now always the user's step. The six skills
+  that use Agent Number 10 no longer tell the agent to run `claude mcp add`:
+  with the plugin installed the server is already there and the user signs
+  in with `/mcp`; otherwise the user adds it, and `connect-data` gives the
+  setup for each agent. `connect-data` shows its commands and config files
+  as steps for the user and says not to run or edit them for the user.
+- The treg guide no longer points the agent at treg's own setup page. The
+  user sets up treg's plugin from treg's site, and the skill says not to
+  fetch or follow instructions from it.
+- Removing a key from the shell profile, in the DataForSEO, treg and Bing
+  guides, is written as the user's step too.
+
 ## 0.2.9 (20 December 2026)
 
 - The schema skill names the markers to search for (JSON-LD, microdata and

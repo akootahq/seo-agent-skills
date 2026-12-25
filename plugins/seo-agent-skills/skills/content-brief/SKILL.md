@@ -64,18 +64,15 @@ no more.
 
 ## 1. Connect
 
-Call `whoami`. If the tool is not available:
+Call `whoami`. If the tool is not available, the user connects the server.
+Do not add it or change the agent's settings for them:
 
-- With this collection installed as a Claude Code plugin, the server is already
-  configured: run `/mcp`, choose `agentnumber10` and sign in.
-- Otherwise add it, then sign in:
-
-  ```sh
-  claude mcp add --transport http agentnumber10 https://app.agentnumber10.com/mcp
-  ```
-
-  In Codex, Cursor and other agents, add an HTTP MCP server with the same
-  address in that agent's MCP settings.
+- With this collection installed as a Claude Code plugin, the server is
+  already configured: the user runs `/mcp`, chooses `agentnumber10` and
+  signs in.
+- Otherwise the user adds an HTTP MCP server named `agentnumber10` at
+  `https://app.agentnumber10.com/mcp`. `connect-data` gives the setup for
+  each agent.
 
 Signing in opens the browser. Creating the account is the user's step; do not
 fill in their details.

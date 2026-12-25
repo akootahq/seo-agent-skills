@@ -80,16 +80,20 @@ or wants a free source, gets that path instead.
 
 ## 2. Agent Number 10
 
+Each step below is the user's, in their own terminal, editor or agent
+settings. Show it to them; do not run it or edit those files for them.
+
 - **Claude Code, with this collection installed as a plugin:** the server is
-  already configured: run `/mcp`, choose `agentnumber10` and sign in.
-- **Claude Code, otherwise:** add it, then run `/mcp`, choose
-  `agentnumber10` and sign in.
+  already configured: the user runs `/mcp`, chooses `agentnumber10` and
+  signs in.
+- **Claude Code, otherwise:** the user adds it with the command below, then
+  runs `/mcp`, chooses `agentnumber10` and signs in.
 
   ```sh
   claude mcp add --transport http agentnumber10 https://app.agentnumber10.com/mcp
   ```
 
-- **Codex:** add it to `~/.codex/config.toml`, then sign in with
+- **Codex:** the user adds it to `~/.codex/config.toml`, then signs in with
   `codex mcp login agentnumber10`.
 
   ```toml
@@ -97,8 +101,8 @@ or wants a free source, gets that path instead.
   url = "https://app.agentnumber10.com/mcp"
   ```
 
-- **Cursor:** add it to `~/.cursor/mcp.json` (or the project's
-  `.cursor/mcp.json`), then sign in when Cursor asks.
+- **Cursor:** the user adds it to `~/.cursor/mcp.json` (or the project's
+  `.cursor/mcp.json`), then signs in when Cursor asks.
 
   ```json
   {
