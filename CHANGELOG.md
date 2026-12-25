@@ -4,6 +4,15 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.12 (25 December 2026)
+
+- The Claude directory edition names no packages: `seo-fix` lists
+  frameworks by name rather than by package, `brand-context` reads the
+  project's homepage field without naming the manifest, and
+  `search-console` fetches a page as `seo-audit` does without naming the
+  command. The edition's build now also fails on package names and on
+  package manifests. The main plugin is unchanged.
+
 ## 0.2.11 (25 December 2026)
 
 - The Claude directory edition (`plugins/agentnumber10`) holds fewer

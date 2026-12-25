@@ -108,6 +108,7 @@ const TRIGGERS = [
   // archive commands and command-line tools named in the text.
   [/\$\(|\$[a-z_]{3,}\b/, "uses a shell variable"],
   [/\bunzip\b|\btar -|\bgh (pr|repo|api)\b/, "names a command-line tool to run"],
+  [/package\.json|(^|[\s`(])@[a-z0-9-]+\/[a-z0-9-]+/, "names a package or a package manifest"],
 ];
 
 function build(outDir) {

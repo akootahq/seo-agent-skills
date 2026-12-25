@@ -26,19 +26,20 @@ say where the user can change it instead.
 
 ## 2. Find where each page is built
 
-Work out the framework before editing:
+Work out the framework from the project's dependencies and config files
+before editing:
 
-| Sign | Framework | Titles and meta usually live in |
-| --- | --- | --- |
-| `next` in package.json | Next.js | `metadata` or `generateMetadata` in `app/**/page.tsx` or `layout.tsx`; `next/head` in `pages/` |
-| `astro` | Astro | the `<head>` in a layout, props passed from each page |
-| `nuxt` | Nuxt | `useHead` / `useSeoMeta`, or `nuxt.config` |
-| `@sveltejs/kit` | SvelteKit | `<svelte:head>` in `+page.svelte` |
-| `gatsby` | Gatsby | the `Head` export or a SEO component |
-| `hugo.toml`, `config.toml` | Hugo | front matter, and `layouts/partials/head.html` |
-| `_config.yml` with Jekyll | Jekyll | front matter, and `_includes/head.html` |
-| `.eleventy.js` | Eleventy | front matter, and the base layout |
-| `.html` files only | Static site | each HTML file |
+| Framework | Titles and meta usually live in |
+| --- | --- |
+| Next.js | `metadata` or `generateMetadata` in `app/**/page.tsx` or `layout.tsx`; `next/head` in `pages/` |
+| Astro | the `<head>` in a layout, props passed from each page |
+| Nuxt | `useHead` / `useSeoMeta`, or `nuxt.config` |
+| SvelteKit | `<svelte:head>` in `+page.svelte` |
+| Gatsby | the `Head` export or a SEO component |
+| Hugo | front matter, and `layouts/partials/head.html` |
+| Jekyll | front matter, and `_includes/head.html` |
+| Eleventy | front matter, and the base layout |
+| Static site | each HTML file |
 
 Map each URL in a finding to the file that renders it. When one template
 renders many pages, fix the template once and say how many pages it covers.
