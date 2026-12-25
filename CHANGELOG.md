@@ -4,7 +4,7 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
-## Unreleased
+## 0.2.10 (25 December 2026)
 
 - A second plugin, `agentnumber10` in `plugins/agentnumber10`, for the
   Claude plugin directory: 25 of the skills with Agent Number 10 as their
