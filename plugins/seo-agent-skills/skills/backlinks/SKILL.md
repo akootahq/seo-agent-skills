@@ -1,6 +1,6 @@
 ---
 name: backlinks
-description: Audit the links pointing to a site from other websites, from real link data. Reports the referring domains, the links gained and lost over time, the link gap against competitors (domains that link to them and not to the site), and broken backlinks worth reclaiming with a redirect or a restored page, then writes a fix list seo-fix and verify-fix can use and an outreach list the user sends themselves. Runs on the user's own Ahrefs account (its MCP server or API) or DataForSEO account (Backlinks API), and for the site's own inbound links only, a free Bing Webmaster Tools key. Asks before every batch of paid calls. For links between the site's own pages, use site-architecture; to connect a source, connect-data. Use when the user asks about backlinks, referring domains, new or lost links, link building or a link gap against competitors, broken backlinks to reclaim, or who links to them or to a competitor.
+description: Audit the links pointing to a site from other websites, from real link data. Reports the referring domains, the links gained and lost over time, the link gap against competitors (domains that link to them and not to the site), and broken backlinks worth reclaiming with a redirect or a restored page, then writes a fix list seo-fix and verify-fix can use and an outreach list the user sends themselves. Runs on Agent Number 10, or the user's own Ahrefs account (its MCP server or API) or DataForSEO account (Backlinks API), and for the site's own inbound links only, a free Bing Webmaster Tools key. Asks before every batch of paid calls. For links between the site's own pages, use site-architecture; to connect a source, connect-data. Use when the user asks about backlinks, referring domains, new or lost links, link building or a link gap against competitors, broken backlinks to reclaim, or who links to them or to a competitor.
 ---
 
 # Backlinks
@@ -20,19 +20,23 @@ the reports, the inputs and the fields to read.
 
 ## Where the data comes from
 
-Agent Number 10 has no backlink tools, so this skill runs on the user's own
-data. Check in this order, and take the first that applies:
+Check in this order, and take the first that applies:
 
-1. **Ahrefs' MCP server:** its tools are available. Use them.
-2. **The Ahrefs API:** `AHREFS_API_KEY` is set.
-3. **DataForSEO's MCP server:** its tools are available. Use `api_request`
+1. **Agent Number 10:** the `agentnumber10` tools are available (`whoami`
+   answers). Use `get_backlinks`, with `list_sites` for the site's
+   `projectId`. If the server is listed but not signed in, ask whether the
+   user wants to sign in (with `/mcp` in Claude Code) or use their own
+   account.
+2. **Ahrefs' MCP server:** its tools are available. Use them.
+3. **The Ahrefs API:** `AHREFS_API_KEY` is set.
+4. **DataForSEO's MCP server:** its tools are available. Use `api_request`
    with the Backlinks API paths.
-4. **The DataForSEO API:** `DATAFORSEO_LOGIN` and `DATAFORSEO_PASSWORD` are
+5. **The DataForSEO API:** `DATAFORSEO_LOGIN` and `DATAFORSEO_PASSWORD` are
    set.
-5. **Bing Webmaster Tools:** `BING_WEBMASTER_API_KEY` is set. Free, but it
+6. **Bing Webmaster Tools:** `BING_WEBMASTER_API_KEY` is set. Free, but it
    covers only the site's own inbound links: no competitors, no history of
    new and lost links, no broken backlinks. Run step 6 only.
-6. **None of these:** stop, and use `connect-data` to connect one source.
+7. **None of these:** stop, and use `connect-data` to connect one source.
 
 Check the variables with tests that print only "set" or "not set", never
 the values:
@@ -49,13 +53,17 @@ Never put figures from two providers in one table or add them up.
 
 ## Before every batch of calls
 
+- Agent Number 10's `get_backlinks` uses the workspace's allowance, one
+  live data lookup per call. A call without `confirm: true` answers that it
+  needs confirmation and changes nothing; once the user agrees, call each
+  with `confirm: true`.
 - Ahrefs calls spend the plan's API units, more for more rows and more
   columns. DataForSEO calls are billed to the user's account. Bing's are
   free.
 - Before a batch, say which calls and how many, and ask: for example "four
   calls on your Ahrefs account: the site's referring domains, and those of
-  two competitors, and its broken backlinks". The go-ahead covers that many
-  calls and no more.
+  two competitors, and its broken backlinks", or "four live data lookups on
+  Agent Number 10". The go-ahead covers that many calls and no more.
 - Ask for the few columns the reference lists, with a limit of 100 rows
   unless the user wants more.
 - Never quote prices, and never report a response's cost or units.
@@ -79,7 +87,8 @@ seen.
   listings, review sites, news and blogs, partners and customers, forums.
   When it is not plain, say "not sorted", rather than guess.
 - Spam: report only what the provider flags (`is_spam` on Ahrefs,
-  `backlinks_spam_score` on DataForSEO), with its own wording. Do not call
+  `backlinks_spam_score` on DataForSEO, `spamScore` on Agent Number 10),
+  with its own wording. Do not call
   links "toxic", and do not suggest a disavow file by default. Mention it
   only for links the user knows came
   from paid or manipulative schemes, and leave the choice to them.
@@ -91,10 +100,12 @@ Over the last 90 days, unless the user names a period:
 
 - **The trend:** new and lost referring domains, month by month (DataForSEO's
   time series), or the referring domains with their new and lost links
-  since the start date (Ahrefs).
+  since the start date (Ahrefs). Agent Number 10's `history` view gives new
+  and lost links month by month.
 - **The lost links that mattered:** the lost links from the strongest
   domains, with the page that linked, the page it linked to, and when it was
-  last seen.
+  last seen. Agent Number 10 lists live links only, so with it, give the
+  monthly counts and say the single lost links are not listed.
 
 For each lost link from a strong domain, fetch the linking page yourself
 (step 4 shows how) to see what happened:
@@ -140,10 +151,10 @@ five competitors from the brand file; ask the user which ones.
   the site excluded. With several competitors in one call, it returns the
   domains that link to all of them: the strongest gap. One call per
   competitor gives the wider list.
-- **Ahrefs:** the referring domains of the site and of each competitor (one
-  call each), then compare the lists yourself: domains in a competitor's
-  list and not in the site's. Ahrefs marks its own Link Intersect report as
-  Enterprise only.
+- **Agent Number 10 or Ahrefs:** the referring domains of the site and of
+  each competitor (one call each), then compare the lists yourself:
+  domains in a competitor's list and not in the site's. Ahrefs marks its
+  own Link Intersect report as Enterprise only.
 
 Rank the gap by how many competitors each domain links to, then by the
 provider's rating. For the top twenty, fetch one linking page per domain

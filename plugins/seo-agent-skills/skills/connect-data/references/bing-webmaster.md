@@ -61,6 +61,6 @@ these commands, and never print the variable.
 
 ## Disconnect
 
-- Delete the `export` line from the shell profile.
+- The user deletes the `export` line from the shell profile.
 - In Bing Webmaster Tools, **Settings**, **API Access**: delete the key.
   Everything that uses it stops working, and a new key can be generated.

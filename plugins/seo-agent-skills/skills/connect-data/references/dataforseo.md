@@ -56,7 +56,7 @@ user to DataForSEO's pricing page.
 
 ## Disconnect
 
-- **API:** delete the two `export` lines from the shell profile.
+- **API:** the user deletes the two `export` lines from the shell profile.
 - **DataForSEO's own server:** remove it the way it was added; the guide
   above has the steps.
 - To end access for good, change the API password at

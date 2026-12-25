@@ -96,7 +96,7 @@ agent reads. Then ask in plain words:
 | `bing-webmaster` | Your Bing Webmaster Tools data: Bing queries and pages, crawl issues, URL checks, inbound links, and submitting changed URLs after you agree | A free Bing Webmaster Tools key |
 | `keyword-research` | Keyword ideas, volume and difficulty for your market, what you already rank for, grouped by page | Agent Number 10, or your own DataForSEO, treg or Ahrefs |
 | `content-brief` | A brief for one query from what ranks, what AI answers say and cite, and your gaps | Agent Number 10, or your own DataForSEO, treg or Ahrefs (AI answers need Agent Number 10) |
-| `backlinks` | Referring domains, new and lost links, the link gap against competitors, and broken backlinks to reclaim | Your own Ahrefs or DataForSEO, or a free Bing key for your own inbound links |
+| `backlinks` | Referring domains, new and lost links, the link gap against competitors, and broken backlinks to reclaim | Agent Number 10, or your own Ahrefs or DataForSEO, or a free Bing key for your own inbound links |
 | `local-seo` | Your business listing, Maps results across an area, and name, address and phone across the site | Agent Number 10, or your own DataForSEO or treg (some checks need nothing) |
 | `client-report` | A client-ready AEO and SEO report, shared as a link that opens without a login | Agent Number 10 |
 
@@ -304,7 +304,8 @@ Read from each project's own repository (README, docs and code) on 23 November
   the answers.
 - With Agent Number 10 connected, the other data skills send what they look
   up to it: `keyword-research` and `content-brief` send keyword seeds and
-  questions, `local-seo` sends business names and map coordinates, and
+  questions, `local-seo` sends business names and map coordinates,
+  `backlinks` sends your domain and your competitors' domains, and
   `search-console` reads your Search Console and Analytics data once you
   connect them there. `content-brief` also fetches the pages that rank, from
   your machine.

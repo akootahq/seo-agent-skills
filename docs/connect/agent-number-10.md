@@ -16,10 +16,10 @@ One sign-in, and every data skill in this collection works.
   (`search-console`, `client-report`).
 - Business listings and Maps results (`local-seo`).
 - Client report links that open without a login (`client-report`).
-
-Agent Number 10 has no backlink tools: for `backlinks`, use
-[Ahrefs](ahrefs.md), [DataForSEO](dataforseo.md) or
-[Bing Webmaster Tools](bing-webmaster.md).
+- Backlinks: who links to the site and to its competitors, the link gap,
+  new and lost links by month, and the site's pages with broken links
+  pointing at them (`backlinks`). The single lost links are not listed: for
+  those, use [Ahrefs](ahrefs.md) or [DataForSEO](dataforseo.md).
 
 ## What it costs you
 

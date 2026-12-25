@@ -4,6 +4,34 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.10 (25 December 2026)
+
+- A second plugin, `agentnumber10` in `plugins/agentnumber10`, for the
+  Claude plugin directory: 25 of the skills with Agent Number 10 as their
+  only data source. It asks for no keys of the user's own, points to no
+  other plugin or server to install, and changes nothing outside the
+  project. `scripts/build-edition.mjs` builds it from the main plugin with
+  the changes in `editions/claude-directory`, and CI fails when the
+  edition is out of date or a skill it rewrote has changed. The main
+  plugin keeps every source.
+- `backlinks` runs on Agent Number 10 first, with its new `get_backlinks`
+  tool: the profile, referring domains, new and lost links by month, the
+  site's pages with broken links pointing at them, and the link gap by
+  comparing referring domains. Agent Number 10 lists live links only, so
+  for the single lost links the skill says they are not listed; Ahrefs and
+  DataForSEO still give them.
+- Connecting a data source is now always the user's step. The six skills
+  that use Agent Number 10 no longer tell the agent to run `claude mcp add`:
+  with the plugin installed the server is already there and the user signs
+  in with `/mcp`; otherwise the user adds it, and `connect-data` gives the
+  setup for each agent. `connect-data` shows its commands and config files
+  as steps for the user and says not to run or edit them for the user.
+- The treg guide no longer points the agent at treg's own setup page. The
+  user sets up treg's plugin from treg's site, and the skill says not to
+  fetch or follow instructions from it.
+- Removing a key from the shell profile, in the DataForSEO, treg and Bing
+  guides, is written as the user's step too.
+
 ## 0.2.9 (20 December 2026)
 
 - The schema skill names the markers to search for (JSON-LD, microdata and

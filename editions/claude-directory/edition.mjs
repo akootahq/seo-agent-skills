@@ -1,0 +1,213 @@
+/**
+ * The Claude plugin directory edition: the main plugin with Agent Number 10
+ * as its only data source. scripts/build-edition.mjs applies this to
+ * plugins/seo-agent-skills and writes plugins/agentnumber10.
+ *
+ * Paths are relative to the plugin folder. Every text to replace, section to
+ * drop and run of lines to drop must be found exactly once, so a change to a
+ * source skill that moves one of them fails the build.
+ */
+
+const connectBlock = `- With this collection installed as a Claude Code plugin, the server is
+  already configured: the user runs \`/mcp\`, chooses \`agentnumber10\` and
+  signs in.
+- Otherwise the user adds an HTTP MCP server named \`agentnumber10\` at
+  \`https://app.agentnumber10.com/mcp\`. \`connect-data\` gives the setup for
+  each agent.`;
+
+const connectBlockEdition = `- The plugin already adds the server: the user runs \`/mcp\`, chooses
+  \`agentnumber10\` and signs in.`;
+
+const dataFromAgentNumber10 = (connectStep) => `## Where the data comes from
+
+Agent Number 10's tools, from the \`agentnumber10\` MCP server that this
+plugin adds. Step ${connectStep} connects it.`;
+
+export default {
+  source: "plugins/seo-agent-skills",
+  target: "plugins/agentnumber10",
+
+  // Bing Webmaster Tools works only with the user's own key.
+  excludeSkills: ["bing-webmaster"],
+
+  // The calls for the user's own accounts, and the setup for each of them.
+  dropFiles: [
+    "skills/connect-data/references/ahrefs.md",
+    "skills/connect-data/references/bing-webmaster.md",
+    "skills/connect-data/references/dataforseo.md",
+    "skills/connect-data/references/google-analytics.md",
+    "skills/connect-data/references/treg.md",
+    "skills/keyword-research/references/own-data.md",
+    "skills/content-brief/references/own-data.md",
+    "skills/local-seo/references/own-data.md",
+  ],
+
+  // Rewritten whole for the edition. sourceSha is the sha256 of the main
+  // plugin's file the copy was written from: when that file changes, the
+  // build fails until the copy is brought up to date and the hash with it.
+  replaceFiles: {
+    "skills/connect-data/SKILL.md": {
+      from: "files/skills/connect-data/SKILL.md",
+      sourceSha: "7fc78422fb66d78b54f356d33101db0fb1738ba28863b8072874aae29819bb94",
+    },
+    "skills/backlinks/SKILL.md": {
+      from: "files/skills/backlinks/SKILL.md",
+      sourceSha: "46608afa2a8ebfe9849ac032d3faf3f475df82a1d29786c20fad03bbe14f7d58",
+    },
+    "skills/backlinks/references/calls.md": {
+      from: "files/skills/backlinks/references/calls.md",
+      sourceSha: "346d0210407e57287fc40aea9fc94e40004630ccc8b3e27a4832a101c0cef5c6",
+    },
+  },
+
+  // Applied in every file where the text is found; `files` is how many.
+  everywhere: [{ replace: connectBlock, with: connectBlockEdition, files: 6 }],
+
+  patches: {
+    "skills/keyword-research/SKILL.md": [
+      {
+        replace:
+          "Runs on Agent Number 10, or on the user's own DataForSEO, treg or Ahrefs account; adding the chosen keywords to rank tracking or the project's keyword list needs Agent Number 10.",
+        with: "Runs on Agent Number 10, which also adds the chosen keywords to rank tracking or the project's keyword list.",
+      },
+      {
+        replace: "`agentnumber10` MCP server), or on the user's own DataForSEO, treg or\nAhrefs account.",
+        with: "`agentnumber10` MCP server).",
+      },
+      { replaceSection: "Where the data comes from", with: dataFromAgentNumber10(1) },
+      { dropSection: "With your own DataForSEO or treg account" },
+      { dropSection: "With your own Ahrefs account" },
+      {
+        replace:
+          "run more than the user agreed to. On the user's own DataForSEO, treg or\n  Ahrefs account, ask before every batch of calls the same way, and never\n  quote prices or report a response's cost or units.",
+        with: "run more than the user agreed to.",
+      },
+    ],
+
+    "skills/content-brief/SKILL.md": [
+      {
+        replace:
+          " Runs on Agent Number 10, or on the user's own DataForSEO, treg or Ahrefs account for the Google results and keyword data.",
+        with: " Runs on Agent Number 10.",
+      },
+      {
+        replace:
+          "Number 10's tools (the `agentnumber10` MCP server), or on the user's own\nDataForSEO, treg or Ahrefs account, and reads the pages that rank directly.",
+        with: "Number 10's tools (the `agentnumber10` MCP server), and reads the pages\nthat rank directly.",
+      },
+      { replaceSection: "Where the data comes from", with: dataFromAgentNumber10(1) },
+      { dropSection: "With your own DataForSEO or treg account" },
+      { dropSection: "With your own Ahrefs account" },
+      {
+        replace:
+          "run more than the user agreed to. On the user's own DataForSEO, treg or\n  Ahrefs account, ask before every batch of calls the same way, and never\n  quote prices or report a response's cost or units.",
+        with: "run more than the user agreed to.",
+      },
+    ],
+
+    "skills/local-seo/SKILL.md": [
+      {
+        replace:
+          "the listing and Maps checks run on Agent Number 10 or on the user's own DataForSEO or treg account, and the newest reviews with their replies need Agent Number 10.",
+        with: "the listing, Maps and review checks run on Agent Number 10.",
+      },
+      {
+        replace:
+          "10's tools (the `agentnumber10` MCP server), or on the user's own\n  DataForSEO or treg account. Every one of those calls is a live data\n  lookup.",
+        with: "10's tools (the `agentnumber10` MCP server). Every one of those calls\n  is a live data lookup.",
+      },
+      {
+        replaceSection: "Where the data comes from",
+        with: `## Where the data comes from
+
+Steps 1 to 3 need none. Steps 4 to 10 use Agent Number 10's tools, from the
+\`agentnumber10\` MCP server that this plugin adds. Step 4 connects it.`,
+      },
+      {
+        replace:
+          "need Agent Number 10,\nor the user's own DataForSEO or treg account for the listing and Maps\n(`connect-data`).",
+        with: "need Agent Number 10\n(`connect-data`).",
+      },
+      { dropSection: "With your own DataForSEO or treg account" },
+      {
+        replace:
+          "and do not run more than the user agreed to. On the\n  user's own DataForSEO or treg account, ask before every batch of calls the\n  same way, and never quote prices or report a response's `cost`.",
+        with: "and do not run more than the user agreed to.",
+      },
+    ],
+
+    "skills/search-console/SKILL.md": [
+      {
+        replace:
+          " It can add Bing's queries with a Bing Webmaster key, and organic visits from Google Analytics. For Bing on its own, use bing-webmaster; for new keyword ideas, keyword-research.",
+        with: " It can add organic visits from Google Analytics, connected in Agent Number 10. For new keyword ideas, use keyword-research.",
+      },
+      {
+        replace:
+          " Two\nfree extras sit beside them: Bing's own query data with a Bing Webmaster\nTools key, and organic visits from Google Analytics through Google's own\nAnalytics MCP server.",
+        with: "",
+      },
+      {
+        dropLines: {
+          from: "Without Analytics in Agent Number 10, Google's own Analytics MCP server",
+          through: "from Search Console.",
+        },
+      },
+      { dropSection: "Bing beside Google" },
+    ],
+
+    "skills/technical-seo/SKILL.md": [
+      { replace: " With a Bing Webmaster key it adds Bing's own crawl issues.", with: "" },
+      {
+        dropLines: {
+          from: "**Bing's own crawl record.**",
+          through: "`-v` to them, and never print the variable.",
+        },
+      },
+    ],
+
+    "skills/seo-audit/SKILL.md": [
+      {
+        replaceSection: "4. Core Web Vitals",
+        with: `## 4. Core Web Vitals
+
+If Agent Number 10 is connected and measures this site (\`list_sites\` lists
+it), \`get_lighthouse\` returns its latest Lighthouse results and Core Web
+Vitals per page. Read them for the home page and the two most important
+priority pages.
+
+- Name them as Agent Number 10's Lighthouse readings, with the date and the
+  strategy (mobile or desktop) of each.
+- LCP is good at 2.5 s or less, INP at 200 ms or less, CLS at 0.1 or less.
+- A page with no reading is "not measured", never a guess.
+
+Without Agent Number 10, say Core Web Vitals were not measured. The user can
+run the pages through PageSpeed Insights (pagespeed.web.dev) in their own
+browser and share what it reports.`,
+      },
+    ],
+
+    "skills/client-report/SKILL.md": [
+      {
+        replace:
+          " When the\n   client's Analytics is not connected in Agent Number 10 but Google's own\n   Analytics MCP server is (`connect-data`), `run_report` gives the organic\n   visits and their landing pages, one call per period, with the\n   parameters in `search-console`, step 5. Name it as Google Analytics, with\n   its dates.",
+        with: "",
+      },
+    ],
+
+    "skills/seo-fix/SKILL.md": [
+      {
+        replace: "`cmp-`, `pseo-`, `llms-`, `local-`, `links-`, `gsc-` or `bing-`)",
+        with: "`cmp-`, `pseo-`, `llms-`, `local-`, `links-` or `gsc-`)",
+      },
+    ],
+
+    "skills/content-refresh/SKILL.md": [
+      {
+        replace:
+          "- If Google's own Analytics MCP server is connected (`connect-data`),\n  `run_report` with `landingPage` and organic sessions for the last 28 days\n  and the 28 before (the parameters are in `search-console`, step 5) shows\n  which landing pages lost organic visits.",
+        with: "- If Agent Number 10 has Google Analytics connected for this site,\n  `get_analytics` with `report: \"organic\"` shows which landing pages lost\n  organic visits against the previous period.",
+      },
+    ],
+  },
+};
