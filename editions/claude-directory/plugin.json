@@ -1,7 +1,7 @@
 {
   "name": "agentnumber10",
   "displayName": "Agent Number 10",
-  "description": "SEO and AI search (AEO/GEO) with your Agent Number 10 account: audits that end in a pull request, each fix checked on the live site, and keyword, backlink, Search Console, local and AI answer data.",
+  "description": "SEO and AI search (AEO/GEO): free page, AI crawler and llms.txt checks with no account, and with your Agent Number 10 account, audits that end in a pull request, each fix checked on the live site, and keyword, backlink, Search Console, local and AI answer data.",
   "author": {
     "name": "Agent Number 10",
     "url": "https://agentnumber10.com"
@@ -28,6 +28,10 @@
     "agentnumber10": {
       "type": "http",
       "url": "https://app.agentnumber10.com/mcp"
+    },
+    "agentnumber10-free": {
+      "type": "http",
+      "url": "https://app.agentnumber10.com/mcp/free"
     }
   }
 }

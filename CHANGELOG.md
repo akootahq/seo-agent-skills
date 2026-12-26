@@ -4,6 +4,18 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.14 (26 December 2026)
+
+- A second server, `agentnumber10-free`, whose checks need no account:
+  `check_page`, `check_ai_crawlers` and `check_llms_txt`, one page at a
+  time. The Claude directory edition and the Codex and ChatGPT plugin add
+  it beside the signed-in server, so one page can be checked in the Claude
+  and ChatGPT apps, where a skill cannot fetch pages itself. In the
+  edition, `aeo-audit` starts with the crawler check. The READMEs say what
+  the free server sends and requests. The main Claude plugin is unchanged.
+- Codex asks for the Agent Number 10 sign-in when a signed-in tool is
+  first used, not at install, so the free checks work straight away.
+
 ## 0.2.13 (26 December 2026)
 
 - The Claude directory edition's `technical-seo` describes its fetch

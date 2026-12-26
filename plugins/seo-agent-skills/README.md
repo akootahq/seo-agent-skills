@@ -62,7 +62,14 @@ runs it.
   Insights API. It uses your own free key when `PAGESPEED_API_KEY` is set.
 - `seo-fix` changes files in your repository on a branch, one commit per fix,
   and asks before it pushes.
-- The plugin adds one MCP server, Agent Number 10 at
+- In Codex and ChatGPT, the plugin also adds Agent Number 10's free
+  server at `https://app.agentnumber10.com/mcp/free`, which needs no
+  account. It takes the address of the page to check; Agent Number 10's
+  server then requests that page (and, for the crawler and llms.txt checks,
+  the site's robots.txt and llms.txt) from the public internet, and keeps a
+  daily count of checks per site and per caller for its limits, not the
+  pages.
+- The plugin adds the Agent Number 10 MCP server at
   `https://app.agentnumber10.com/mcp`. Only the skills marked "Agent Number
   10" above use it, after you sign in. They send your domain and what they
   look up (questions you track, keyword seeds, business names and map

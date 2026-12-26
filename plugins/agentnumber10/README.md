@@ -8,9 +8,15 @@ also show what ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews
 answer about you, before a fix and after it, with keyword, backlink, Google
 Maps and Search Console data.
 
-## Sign in
+## Free checks, and signing in
 
-The plugin adds the Agent Number 10 server. In Claude Code, run `/mcp`,
+The plugin adds two Agent Number 10 servers. `agentnumber10-free` needs no
+account: its checks of one page at a time (`check_page`, `check_ai_crawlers`,
+`check_llms_txt`) also work in the Claude app, where a skill cannot fetch
+pages itself. Ask Claude to check a page and it uses them; `aeo-audit` starts
+with the crawler check.
+
+For your own data, sign in to `agentnumber10`: in Claude Code, run `/mcp`,
 choose `agentnumber10` and sign in. The audit and content skills need no
 account: they read your site's public pages.
 
@@ -50,9 +56,14 @@ account: they read your site's public pages.
   site's public pages with one recognisable user agent, at most one request
   a second, and save them under `.agents/audits/raw/`. They never log in
   and never submit forms.
-- The plugin adds one MCP server, Agent Number 10 at
-  `https://app.agentnumber10.com/mcp`. Only the skills marked "Agent Number
-  10" above use it, after you sign in. They send your domain and what they
+- The plugin adds two MCP servers. The free one, at
+  `https://app.agentnumber10.com/mcp/free`, takes the address of the page
+  to check; Agent Number 10's server then requests that page (and, for the
+  crawler and llms.txt checks, the site's robots.txt and llms.txt) from the
+  public internet, as a recognisable checker. It keeps a daily count of
+  checks per site and per caller for its limits, not the pages.
+- The other, Agent Number 10 at `https://app.agentnumber10.com/mcp`, is
+  used only by the skills marked "Agent Number 10" above, after you sign in. They send your domain and what they
   look up: the questions you track, keyword seeds, competitors' domains,
   business names and map coordinates. Search Console and Google Analytics
   are read only once you connect them in the Agent Number 10 app. Every
