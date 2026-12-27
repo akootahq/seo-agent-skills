@@ -101,6 +101,18 @@ if (/\bfree\b/i.test(listingText)) {
   fail(".codex-plugin/plugin.json", 'listing text says "free"; OpenAI refuses pricing words');
 }
 
+// OpenAI caps the listed name at 30 characters. The rename in 0.2.18 made it 49,
+// so every upload after it was refused and ChatGPT kept showing the old name
+// until 0.2.23. The limit is checked here so that never happens silently again.
+const NAME_LIMIT = 30;
+const displayName = manifest.interface?.displayName ?? "";
+if (displayName.length > NAME_LIMIT) {
+  fail(
+    ".codex-plugin/plugin.json",
+    `interface.displayName is ${displayName.length} characters; OpenAI allows ${NAME_LIMIT}`,
+  );
+}
+
 const stage = mkdtempSync(join(tmpdir(), "an10-openai-"));
 try {
   cpSync(sourceDir, stage, { recursive: true });

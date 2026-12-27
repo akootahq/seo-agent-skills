@@ -2,7 +2,7 @@
   "mcpServers": {
     "agentnumber10": {
       "type": "streamable-http",
-      "url": "https://app.agentnumber10.com/mcp",
+      "url": "https://app.agentnumber10.com/mcp?mode=mixed",
       "extensions": {
         "com.openai": {
           "auth": {
@@ -34,7 +34,16 @@
               "profile",
               "email",
               "offline_access"
-            ]
+            ],
+            "oidcEnabled": true,
+            "oidcScopesSupported": [
+              "email",
+              "offline_access",
+              "openid",
+              "profile"
+            ],
+            "oidcConfigurationUrl": "https://app.agentnumber10.com/api/auth/.well-known/openid-configuration",
+            "oidcUserinfoEndpoint": "https://app.agentnumber10.com/api/auth/oauth2/userinfo"
           }
         }
       }

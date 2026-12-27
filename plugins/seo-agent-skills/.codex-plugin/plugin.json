@@ -21,7 +21,7 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "SEO & AI Visibility Optimizer - Agentnumber10.com",
+    "displayName": "SEO & AEO · agentnumber10.com",
     "shortDescription": "SEO and AEO audits with fixes",
     "longDescription": "Agent skills for SEO and AI search (AEO/GEO). Audit a website's technical and on-page SEO, its structured data, images, internal links and readiness for AI assistants; make the fixes in your own code as a pull request; and check each fix on the live site. With an Agentnumber10.com account it also reads what AI assistants answer about your brand, who they name instead, your Search Console data, keywords and local listings, and shows readings before and after a fix. Checks of one page, its AI crawler access and its llms.txt need no account. For website owners, developers, SEO specialists and agencies. Limits: the page audits read public pages only; skills that use your own data providers need your own keys; AI answers and history need an Agentnumber10.com account.",
     "developerName": "Agentnumber10.com",
