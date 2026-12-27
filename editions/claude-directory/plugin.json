@@ -1,6 +1,6 @@
 {
   "name": "agentnumber10",
-  "displayName": "SEO & AEO Audit, Keyword Research & AI Visibility by agentnumber10.com",
+  "displayName": "Agent Number 10",
   "description": "Free page, AI crawler and llms.txt checks with no account. With an account: site audits that end in a pull request you review and merge, each fix then checked on the live site, plus keyword research, backlinks, rank tracking, Google Search Console, local SEO, and how ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews answer about your brand.",
   "author": {
     "name": "Agent Number 10",
@@ -9,6 +9,10 @@
   "homepage": "https://github.com/akootahq/seo-agent-skills",
   "repository": "https://github.com/akootahq/seo-agent-skills",
   "license": "MIT",
+  "privacyPolicyUrl": "https://agentnumber10.com/privacy",
+  "termsOfServiceUrl": "https://agentnumber10.com/terms",
+  "supportUrl": "https://github.com/akootahq/seo-agent-skills/issues",
+  "documentationUrl": "https://agentnumber10.com/tools/seo-agent-skills",
   "keywords": [
     "seo",
     "seo-audit",
