@@ -4,6 +4,16 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.22 (27 December 2026)
+
+- A third build path, `plugins/an10-directory`. The directory reads a
+  listing's icon once, when the submission is first saved, and the submission
+  at `plugins/an10` was first checked against a commit that had no icon, so
+  there is no way to tell from that listing whether the icon was refused on
+  its merits or never registered. A path that has never been submitted answers
+  it: the icon is there from the first check. All three folders hold the same
+  plugin, and the two older ones go once this is settled.
+
 ## 0.2.21 (27 December 2026)
 
 - The Claude edition no longer names an image file anywhere in its text. The

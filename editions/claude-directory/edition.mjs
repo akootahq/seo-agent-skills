@@ -46,7 +46,13 @@ export default {
   // published listing cannot be renamed, so the listing carrying the current
   // name has to be a new submission at a path of its own. Both folders hold
   // the same plugin; plugins/agentnumber10 goes once its listing does.
-  extraTargets: ["plugins/an10"],
+  // plugins/an10 carried a submission the directory refused twice. A refused
+  // submission still holds its repository and path, and the icon a listing
+  // shows is read once, when the submission is first saved, so testing
+  // whether an icon present from the very first check is accepted needs a
+  // path that has never been submitted. Both older folders go once this is
+  // settled; all three hold the same plugin.
+  extraTargets: ["plugins/an10", "plugins/an10-directory"],
 
   // Bing Webmaster Tools works only with the user's own key.
   excludeSkills: ["bing-webmaster"],
