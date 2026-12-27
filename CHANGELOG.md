@@ -4,6 +4,22 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.16 (27 December 2026)
+
+- The listing's name goes back to what the live version has. A plugin that is
+  already published cannot rename itself through the directory's automatic
+  check: `name`, `displayName` and `author` have to match the live version,
+  and 0.2.15 was refused for changing them. The rename is worth asking a
+  person for, so it moves to its own version and its own appeal, and
+  everything else here stops waiting on it.
+- `privacyPolicyUrl`, `termsOfServiceUrl`, `supportUrl` and
+  `documentationUrl` are back. Taking them out in 0.2.15 was a mistake: the
+  directory reads all four, shows them on the listing, and asks a plugin that
+  calls a remote MCP server to link a privacy policy.
+- Everything 0.2.15 got right is kept: one server, the icon, and a
+  description that says what the free checks are before it says what an
+  account adds.
+
 ## 0.2.15 (27 December 2026)
 
 - The second server is gone, and nothing is lost by it. `agentnumber10`
