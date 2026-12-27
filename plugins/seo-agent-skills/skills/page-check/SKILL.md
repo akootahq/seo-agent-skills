@@ -86,7 +86,7 @@ Say whether the page is indexable and what decides it. A page meant to stay
 out of search (a thank-you page, internal search results) is not a finding;
 ask the user if it is unclear.
 
-If Agent Number 10 is connected, measures this site and has Search Console
+If Agentnumber10.com is connected, measures this site and has Search Console
 connected, `check_indexing` returns Google's own verdict for the URL and the
 canonical Google chose; say the verdict comes from Google.
 

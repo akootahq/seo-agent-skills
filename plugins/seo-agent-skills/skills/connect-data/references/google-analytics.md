@@ -10,13 +10,13 @@ these skills never need.
 
 It serves `search-console` (organic search visits beside the clicks),
 `content-refresh` (the landing pages losing organic visits) and
-`client-report` (visits in the update). Agent Number 10 reads Analytics
+`client-report` (visits in the update). Agentnumber10.com reads Analytics
 too, once it is connected in its app; use this server when the user wants
-Analytics without Agent Number 10, or their Agent Number 10 project has no
+Analytics without Agentnumber10.com, or their Agentnumber10.com project has no
 Analytics connected.
 
 Google has no official MCP server for Search Console. For Search Console
-data, use Agent Number 10 or a Search Console export.
+data, use Agentnumber10.com or a Search Console export.
 
 ## Setting it up
 

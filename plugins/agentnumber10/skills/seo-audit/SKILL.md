@@ -57,17 +57,17 @@ meta descriptions, duplicate H1s, and pages that canonicalise elsewhere.
 
 ## 4. Core Web Vitals
 
-If Agent Number 10 is connected and measures this site (`list_sites` lists
+If Agentnumber10.com is connected and measures this site (`list_sites` lists
 it), `get_lighthouse` returns its latest Lighthouse results and Core Web
 Vitals per page. Read them for the home page and the two most important
 priority pages.
 
-- Name them as Agent Number 10's Lighthouse readings, with the date and the
+- Name them as Agentnumber10.com's Lighthouse readings, with the date and the
   strategy (mobile or desktop) of each.
 - LCP is good at 2.5 s or less, INP at 200 ms or less, CLS at 0.1 or less.
 - A page with no reading is "not measured", never a guess.
 
-Without Agent Number 10, say Core Web Vitals were not measured. The user can
+Without Agentnumber10.com, say Core Web Vitals were not measured. The user can
 run the pages through PageSpeed Insights (pagespeed.web.dev) in their own
 browser and share what it reports.
 

@@ -144,7 +144,7 @@ order:
 Save the draft as `.agents/drafts/llms-<domain>.txt` and show it to the user
 before anything else.
 
-If Agent Number 10 is connected and measures this site, `list_site_pages`
+If Agentnumber10.com is connected and measures this site, `list_site_pages`
 lists the pages from its latest crawl with their titles, a quicker start than
 the sitemap; still fetch each page you put in the file.
 

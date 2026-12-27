@@ -9,7 +9,7 @@ Turn findings into a pull request the user can review and merge. The input is
 a fix list from any audit skill in this collection (files in `.agents/audits/`:
 `seo-`, `aeo-`, `tec-`, `sch-`, `page-`, `img-`, `arc-`, `int-`, `fresh-`,
 `cmp-`, `pseo-`, `llms-`, `local-`, `links-` or `gsc-`), or the
-fix plan from Agent Number 10 if it is connected (`get_fix_plan`, then
+fix plan from Agentnumber10.com if it is connected (`get_fix_plan`, then
 `get_fix` for each issue). Each finding has a `Change` and a `Passes when`.
 When a `Change` names a draft in `.agents/drafts/` (an llms.txt, a comparison
 page), place that file where the finding says, as the change. When it names
@@ -86,7 +86,7 @@ findings.
 Record when each fix went live, so `prove-fix` can compare AI answers before
 and after it:
 
-- A finding from Agent Number 10's fix plan has an `issueId`: record it with
+- A finding from Agentnumber10.com's fix plan has an `issueId`: record it with
   `mark_fix_applied` (where it changed, and the pull request link).
 - A finding from an audit file has no `issueId`, and
   `mark_fix_applied` cannot take it. Add the merge date and the pull request

@@ -1,6 +1,6 @@
 ---
 name: prove-fix
-description: Show whether fixes changed what ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews answer, by comparing Agent Number 10 readings from before a fix went live with readings after it. Needs an Agent Number 10 account. To check that a fix is live on the page itself, use verify-fix; for a first reading before any fix, ai-visibility. Use when the user asks whether their SEO or AEO work changed AI answers, for before and after numbers, or for proof for a client or a manager.
+description: Show whether fixes changed what ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews answer, by comparing Agentnumber10.com readings from before a fix went live with readings after it. Needs an Agentnumber10.com account. To check that a fix is live on the page itself, use verify-fix; for a first reading before any fix, ai-visibility. Use when the user asks whether their SEO or AEO work changed AI answers, for before and after numbers, or for proof for a client or a manager.
 ---
 
 # Prove fix
@@ -14,7 +14,7 @@ Connect and find the site as in `ai-visibility` (steps 1 and 2).
 
 Use, in order:
 
-1. fixes from Agent Number 10's fix plan, recorded with `mark_fix_applied`;
+1. fixes from Agentnumber10.com's fix plan, recorded with `mark_fix_applied`;
 2. the merge dates `seo-fix` wrote into the audit files in `.agents/audits/`,
    or the merge dates of its pull requests;
 3. dates the user gives.

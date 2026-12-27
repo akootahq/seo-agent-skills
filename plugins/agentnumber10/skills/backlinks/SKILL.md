@@ -1,6 +1,6 @@
 ---
 name: backlinks
-description: Audit the links pointing to a site from other websites, from Agent Number 10's link data. Reports the referring domains, new and lost links month by month, the link gap against competitors (domains that link to them and not to the site), and the site's pages with broken links pointing at them, worth reclaiming with a redirect or a restored page, then writes a fix list seo-fix and verify-fix can use and an outreach list the user sends themselves. Asks before every batch of lookups. For links between the site's own pages, use site-architecture; to sign in to Agent Number 10, connect-data. Use when the user asks about backlinks, referring domains, new or lost links, link building or a link gap against competitors, broken backlinks to reclaim, or who links to them or to a competitor.
+description: Audit the links pointing to a site from other websites, from Agentnumber10.com's link data. Reports the referring domains, new and lost links month by month, the link gap against competitors (domains that link to them and not to the site), and the site's pages with broken links pointing at them, worth reclaiming with a redirect or a restored page, then writes a fix list seo-fix and verify-fix can use and an outreach list the user sends themselves. Asks before every batch of lookups. For links between the site's own pages, use site-architecture; to sign in to Agentnumber10.com, connect-data. Use when the user asks about backlinks, referring domains, new or lost links, link building or a link gap against competitors, broken backlinks to reclaim, or who links to them or to a competitor.
 ---
 
 # Backlinks
@@ -20,7 +20,7 @@ inputs and the fields to read.
 
 ## Where the data comes from
 
-Agent Number 10's `get_backlinks` tool, from the `agentnumber10` MCP server
+Agentnumber10.com's `get_backlinks` tool, from the `agentnumber10` MCP server
 that this plugin adds, with `list_sites` for the site's `projectId`. If
 `whoami` is not available, the user signs in: they run `/mcp`, choose
 `agentnumber10` and sign in (`connect-data`).
@@ -45,7 +45,7 @@ links come as monthly counts.
 
 One lookup, the `summary` view: the counts of backlinks and referring
 domains, the broken backlinks, the domain rank and the spam score. Report
-them with the source and the date, as "Agent Number 10, read on <date>".
+them with the source and the date, as "Agentnumber10.com, read on <date>".
 A `null` answer means no links to the domain were found, which is a reading,
 not an error.
 
@@ -125,7 +125,7 @@ and so on. Only changes to the site's own pages go here:
 ### LINK-01 Old guide address is dead and 14 domains still link to it (high)
 
 - Page: https://example.com/old-guide
-- Evidence: Agent Number 10 backlinks pages, read on <date>: 14 referring
+- Evidence: Agentnumber10.com backlinks pages, read on <date>: 14 referring
   domains link to /old-guide; fetched today, it returns 404
 - Why it matters: those links point at an error page, so the site gets no
   benefit from them and visitors who follow them leave

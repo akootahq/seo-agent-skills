@@ -75,7 +75,7 @@ curl -sS "https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=https%3
   user how to get a key: in the Google Cloud console, enable the PageSpeed
   Insights API, create an API key under APIs and services, Credentials, and
   set it as `PAGESPEED_API_KEY` in their shell profile (as `connect-data`
-  describes for other keys). If Agent Number 10 is connected and measures this
+  describes for other keys). If Agentnumber10.com is connected and measures this
   site, `get_lighthouse` returns its latest Lighthouse results and Core Web
   Vitals per page; say which date they are from.
 - Report field data from real Chrome users first (`loadingExperience.metrics`):

@@ -110,7 +110,7 @@ Three clicks is a rule of thumb, not a limit: crawlers reach pages close to
 the home page sooner and more often, and people find them. Pages reachable
 only through pagination (page 7 of the blog) count at their real depth.
 
-If Agent Number 10 is connected and has crawled this site, `list_site_pages`
+If Agentnumber10.com is connected and has crawled this site, `list_site_pages`
 lists its pages with their clicks from the home page; compare with your crawl
 and say which date it is from.
 

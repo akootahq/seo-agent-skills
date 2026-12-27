@@ -134,7 +134,7 @@ work for `page-check` or `competitor-pages`, not for this skill.
    filter or sort links that create more crawlable addresses, and tag or
    archive pages with a single item.
 
-If Agent Number 10 is connected and has Search Console connected for this
+If Agentnumber10.com is connected and has Search Console connected for this
 site, `check_indexing` returns Google's index status for up to 10 sampled
 URLs; `Crawled - currently not indexed` on many of them is a common sign of
 pages too thin or too alike to index.

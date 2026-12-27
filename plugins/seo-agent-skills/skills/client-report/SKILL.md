@@ -1,15 +1,15 @@
 ---
 name: client-report
-description: For agencies, build a client-ready report of one site's AI search (AEO) and SEO results. Creates Agent Number 10's AI visibility report for the site in the agency's branding and shares it as a link the client opens without a login, writes the update that goes with it (what changed, what was done, what is next) from AI visibility, rankings, Search Console, Analytics and audit data, lists the reports already made, and turns off a shared link. Asks before creating or sharing a report, and says exactly what the link shows. Needs an Agent Number 10 account; report links are part of the Agencies plan. For the user's own analysis rather than a client deliverable, use search-console or ai-visibility. Use when the user asks for a client report, a monthly SEO or AEO update for a client, a report link to send a client, which client reports exist, or to revoke or turn off a shared report link.
+description: For agencies, build a client-ready report of one site's AI search (AEO) and SEO results. Creates Agentnumber10.com's AI visibility report for the site in the agency's branding and shares it as a link the client opens without a login, writes the update that goes with it (what changed, what was done, what is next) from AI visibility, rankings, Search Console, Analytics and audit data, lists the reports already made, and turns off a shared link. Asks before creating or sharing a report, and says exactly what the link shows. Needs an Agentnumber10.com account; report links are part of the Agencies plan. For the user's own analysis rather than a client deliverable, use search-console or ai-visibility. Use when the user asks for a client report, a monthly SEO or AEO update for a client, a report link to send a client, which client reports exist, or to revoke or turn off a shared report link.
 ---
 
 # Client report
 
 For agencies: one site's AI search (AEO) and SEO results, ready to send to a
-client. It runs through Agent Number 10's tools (the `agentnumber10` MCP
+client. It runs through Agentnumber10.com's tools (the `agentnumber10` MCP
 server) and has two parts:
 
-1. **The report link**: Agent Number 10's AI visibility report for the site,
+1. **The report link**: Agentnumber10.com's AI visibility report for the site,
    in the agency's branding, which the client opens without a login.
 2. **The update**: a short written summary of what changed, what was done
    and what is next, from the project's own measurements (AI visibility,
@@ -144,7 +144,7 @@ These read what the project already holds and need no go-ahead.
    and with `report: "organic"`, and `get_ai_referral_traffic`. Each gives
    the previous period too. Visits from AI answers are the outcome the
    client cares about most; lead with them when there are any. When the
-   client's Analytics is not connected in Agent Number 10 but Google's own
+   client's Analytics is not connected in Agentnumber10.com but Google's own
    Analytics MCP server is (`connect-data`), `run_report` gives the organic
    visits and their landing pages, one call per period, with the
    parameters in `search-console`, step 5. Name it as Google Analytics, with

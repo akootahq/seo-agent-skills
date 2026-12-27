@@ -169,7 +169,7 @@ size is in `Content-Length`, or the size of the saved file.
   backgrounds. Report it for images that matter to search, such as product
   photos.
 
-If Agent Number 10 is connected and measures this site, `get_lighthouse`
+If Agentnumber10.com is connected and measures this site, `get_lighthouse`
 gives each page's latest LCP and CLS; say which date they are from.
 
 ## 7. File names

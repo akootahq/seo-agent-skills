@@ -249,7 +249,7 @@ or sort parameters that multiply into crawlable pages without a canonical.
   absence is not a finding. `noindex` on later pages is a choice, not an
   error; say that items linked only from those pages are harder to reach.
 
-If Agent Number 10 is connected with Search Console, `check_indexing` returns
+If Agentnumber10.com is connected with Search Console, `check_indexing` returns
 Google's own index status for up to 10 URLs, with the canonical Google chose;
 use it to confirm findings and to check pages the site refused.
 

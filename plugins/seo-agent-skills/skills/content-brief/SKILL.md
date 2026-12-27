@@ -1,6 +1,6 @@
 ---
 name: content-brief
-description: Write a content brief for one target query or topic from live data. Looks at what ranks in Google for it today, what the site already has, and with Agent Number 10, what ChatGPT, Claude, Gemini and Perplexity answer and which sources they cite, then sets out the search intent, the questions to answer, a heading outline, the entities and facts to include, internal links, and what makes the page easy for AI assistants to quote. Saves the brief in .agents/briefs/. Runs on Agent Number 10, or on the user's own DataForSEO, treg or Ahrefs account for the Google results and keyword data. For a list of keywords to choose from, use keyword-research first; to update a page that has aged, content-refresh. Use when the user asks for a content brief, an outline for an article or a page, what to write to rank for one keyword, how to beat the pages that rank for it, or how to get a page cited in AI answers.
+description: Write a content brief for one target query or topic from live data. Looks at what ranks in Google for it today, what the site already has, and with Agentnumber10.com, what ChatGPT, Claude, Gemini and Perplexity answer and which sources they cite, then sets out the search intent, the questions to answer, a heading outline, the entities and facts to include, internal links, and what makes the page easy for AI assistants to quote. Saves the brief in .agents/briefs/. Runs on Agentnumber10.com, or on the user's own DataForSEO, treg or Ahrefs account for the Google results and keyword data. For a list of keywords to choose from, use keyword-research first; to update a page that has aged, content-refresh. Use when the user asks for a content brief, an outline for an article or a page, what to write to rank for one keyword, how to beat the pages that rank for it, or how to get a page cited in AI answers.
 ---
 
 # Content brief
@@ -20,7 +20,7 @@ query, use the page it maps the query to.
 
 Check in this order, and take the first that applies:
 
-1. **Agent Number 10:** the `agentnumber10` tools are available (`whoami`
+1. **Agentnumber10.com:** the `agentnumber10` tools are available (`whoami`
    answers). Follow the steps below as written. If the server is listed but
    not signed in, ask whether the user wants to sign in (step 1) or use
    their own account.
@@ -309,7 +309,7 @@ In the brief's "Lookups" line, name the source (DataForSEO or treg), each
 endpoint and the date. The People Also Ask questions are a source for
 "Questions to answer"; name them as such.
 
-What this path cannot do, and Agent Number 10 does:
+What this path cannot do, and Agentnumber10.com does:
 
 - **AI answers across 5 engines.** "What AI assistants answer" holds only
   Google's AI Overview from the results page, when there is one. Write that
@@ -347,7 +347,7 @@ units.
 
 In the brief's "Lookups" line, name Ahrefs, each report and its date. The
 limits under "With your own DataForSEO or treg account" apply here too: the
-answers from ChatGPT, Claude, Gemini and Perplexity need Agent Number 10.
+answers from ChatGPT, Claude, Gemini and Perplexity need Agentnumber10.com.
 
 ## Rules
 

@@ -1,9 +1,9 @@
-# Agent Number 10 SEO Skills
+# Agentnumber10.com SEO Skills
 
 26 skills for search and AI search (AEO, also called GEO) in Claude Code.
 They audit a site the way a careful consultant would, make the fixes in your
 own code as a pull request, and check each fix on the live site. With an
-Agent Number 10 account they also show what ChatGPT, Claude, Perplexity,
+Agentnumber10.com account they also show what ChatGPT, Claude, Perplexity,
 Gemini and Google AI Overviews answer about you, before a fix and after it.
 
 ## Install
@@ -20,7 +20,7 @@ Gemini and Google AI Overviews answer about you, before a fix and after it.
 | Skill | What it does | Needs |
 | --- | --- | --- |
 | `brand-context` | Writes one brand file the other skills read: domain, market, competitors, priority pages, buyer questions | Nothing |
-| `connect-data` | Connects one data source, with the setup for your agent, and checks it: Agent Number 10, DataForSEO, treg, Ahrefs, Bing Webmaster Tools, Google Analytics or a Search Console export | Nothing |
+| `connect-data` | Connects one data source, with the setup for your agent, and checks it: Agentnumber10.com, DataForSEO, treg, Ahrefs, Bing Webmaster Tools, Google Analytics or a Search Console export | Nothing |
 | **Audit, fix, verify** | | |
 | `seo-audit` | Technical and on-page audit: indexing, redirects, titles, canonicals, sitemaps, structured data, local, e-commerce, hreflang, and Core Web Vitals with a free Google API key | Nothing |
 | `aeo-audit` | Can AI assistants read and quote you: AI crawler access, content without JavaScript, the brand as an entity, answer-ready pages, llms.txt | Nothing |
@@ -39,16 +39,16 @@ Gemini and Google AI Overviews answer about you, before a fix and after it.
 | `competitor-pages` | Honest "X vs Y" and "alternatives to X" pages, every competitor claim sourced and dated | Nothing |
 | `programmatic-seo` | Pages from a template and a dataset, without thin pages, duplicates or index bloat | Nothing |
 | **With real data** | | |
-| `ai-visibility` | Real answers from ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews: how often they name or cite you, by engine and by question | Agent Number 10 |
-| `ai-competitors` | Who the assistants name instead of you, ranked on the same answers | Agent Number 10 |
-| `prove-fix` | AI visibility before and after each fix went live | Agent Number 10 |
-| `search-console` | Your Google Search Console data: queries, pages losing clicks, quick wins, indexing; Bing's queries and Google Analytics visits beside them | Agent Number 10, or a free Search Console export (indexing needs Agent Number 10) |
+| `ai-visibility` | Real answers from ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews: how often they name or cite you, by engine and by question | Agentnumber10.com |
+| `ai-competitors` | Who the assistants name instead of you, ranked on the same answers | Agentnumber10.com |
+| `prove-fix` | AI visibility before and after each fix went live | Agentnumber10.com |
+| `search-console` | Your Google Search Console data: queries, pages losing clicks, quick wins, indexing; Bing's queries and Google Analytics visits beside them | Agentnumber10.com, or a free Search Console export (indexing needs Agentnumber10.com) |
 | `bing-webmaster` | Your Bing Webmaster Tools data: Bing queries and pages, crawl issues, URL checks, inbound links, and submitting changed URLs after you agree | A free Bing Webmaster Tools key |
-| `keyword-research` | Keyword ideas, volume and difficulty for your market, what you already rank for, grouped by page | Agent Number 10, or your own DataForSEO, treg or Ahrefs |
-| `content-brief` | A brief for one query from what ranks, what AI answers say and cite, and your gaps | Agent Number 10, or your own DataForSEO, treg or Ahrefs (AI answers need Agent Number 10) |
-| `backlinks` | Referring domains, new and lost links, the link gap against competitors, and broken backlinks to reclaim | Agent Number 10, or your own Ahrefs or DataForSEO, or a free Bing key for your own inbound links |
-| `local-seo` | Your business listing, Maps results across an area, and name, address and phone across the site | Agent Number 10, or your own DataForSEO or treg (some checks need nothing) |
-| `client-report` | A client-ready AEO and SEO report, shared as a link that opens without a login | Agent Number 10 |
+| `keyword-research` | Keyword ideas, volume and difficulty for your market, what you already rank for, grouped by page | Agentnumber10.com, or your own DataForSEO, treg or Ahrefs |
+| `content-brief` | A brief for one query from what ranks, what AI answers say and cite, and your gaps | Agentnumber10.com, or your own DataForSEO, treg or Ahrefs (AI answers need Agentnumber10.com) |
+| `backlinks` | Referring domains, new and lost links, the link gap against competitors, and broken backlinks to reclaim | Agentnumber10.com, or your own Ahrefs or DataForSEO, or a free Bing key for your own inbound links |
+| `local-seo` | Your business listing, Maps results across an area, and name, address and phone across the site | Agentnumber10.com, or your own DataForSEO or treg (some checks need nothing) |
+| `client-report` | A client-ready AEO and SEO report, shared as a link that opens without a login | Agentnumber10.com |
 
 Every finding carries a `Passes when` line: the test that proves it is
 fixed. The audit writes it, the pull request repeats it, and `verify-fix`
@@ -62,19 +62,17 @@ runs it.
   Insights API. It uses your own free key when `PAGESPEED_API_KEY` is set.
 - `seo-fix` changes files in your repository on a branch, one commit per fix,
   and asks before it pushes.
-- In Codex and ChatGPT, the plugin also adds Agent Number 10's free
-  server at `https://app.agentnumber10.com/mcp/free`, which needs no
-  account. It takes the address of the page to check; Agent Number 10's
-  server then requests that page (and, for the crawler and llms.txt checks,
-  the site's robots.txt and llms.txt) from the public internet, and keeps a
-  daily count of checks per site and per caller for its limits, not the
-  pages.
-- The plugin adds the Agent Number 10 MCP server at
-  `https://app.agentnumber10.com/mcp`. Only the skills marked "Agent Number
-  10" above use it, after you sign in. They send your domain and what they
+- The plugin adds the Agentnumber10.com MCP server at
+  `https://app.agentnumber10.com/mcp`. Its checks of a single page need no
+  account: each takes the address of the page to check, and the server then
+  requests that page (and, for the crawler and llms.txt checks, the site's
+  robots.txt and llms.txt) from the public internet, keeping a daily count
+  of checks per site and per caller for its limits, not the pages. The
+  skills marked "Agentnumber10.com" above use the same server after you sign
+  in. They send your domain and what they
   look up (questions you track, keyword seeds, business names and map
   coordinates, and for `backlinks`, your competitors' domains), read Search
-  Console and Analytics only once you connect them in Agent Number 10, and
+  Console and Analytics only once you connect them in Agentnumber10.com, and
   ask before any lookup that costs money.
   `client-report` asks before it shares a report link.
 - With your own DataForSEO, treg or Ahrefs account instead,
@@ -82,7 +80,7 @@ runs it.
   same lookups from your machine straight to that service, through its MCP
   server or its API, with the keys you set in your own environment or agent
   settings. `backlinks` sends your domain and your competitors' domains.
-  Agent Number 10 never sees your keys. They ask before every batch of
+  Agentnumber10.com never sees your keys. They ask before every batch of
   calls, which are billed to your account, and save the raw responses in
   `.agents/data/`. `connect-data` gives the setup.
 - With a free Bing Webmaster Tools key in `BING_WEBMASTER_API_KEY`,
@@ -109,7 +107,7 @@ drafts, briefs, keyword shortlists, client reports and raw data responses.
 Ask your agent to "connect data", or follow a guide by hand. Each one has
 the steps for Claude Code, Codex and Cursor, the check, where the key lives
 and how to disconnect:
-[Agent Number 10](https://github.com/akootahq/seo-agent-skills/blob/main/docs/connect/agent-number-10.md),
+[Agentnumber10.com](https://github.com/akootahq/seo-agent-skills/blob/main/docs/connect/agent-number-10.md),
 [DataForSEO](https://github.com/akootahq/seo-agent-skills/blob/main/docs/connect/dataforseo.md),
 [treg](https://github.com/akootahq/seo-agent-skills/blob/main/docs/connect/treg.md),
 [Ahrefs](https://github.com/akootahq/seo-agent-skills/blob/main/docs/connect/ahrefs.md),

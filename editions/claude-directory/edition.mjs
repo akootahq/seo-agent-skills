@@ -1,5 +1,5 @@
 /**
- * The Claude plugin directory edition: the main plugin with Agent Number 10
+ * The Claude plugin directory edition: the main plugin with Agentnumber10.com
  * as its only data source. scripts/build-edition.mjs applies this to
  * plugins/seo-agent-skills and writes plugins/agentnumber10.
  *
@@ -20,7 +20,7 @@ const connectBlockEdition = `- The plugin already adds the server: the user runs
 
 const dataFromAgentNumber10 = (connectStep) => `## Where the data comes from
 
-Agent Number 10's tools, from the \`agentnumber10\` MCP server that this
+Agentnumber10.com's tools, from the \`agentnumber10\` MCP server that this
 plugin adds. Step ${connectStep} connects it.`;
 
 // The free checks. They used to need a second server; the one
@@ -65,11 +65,11 @@ export default {
   replaceFiles: {
     "skills/connect-data/SKILL.md": {
       from: "files/skills/connect-data/SKILL.md",
-      sourceSha: "7fc78422fb66d78b54f356d33101db0fb1738ba28863b8072874aae29819bb94",
+      sourceSha: "8ef4bf3005f7418cb8f48b81b59930dc8060e14d41ad86bc8c52d0d63fd26566",
     },
     "skills/backlinks/SKILL.md": {
       from: "files/skills/backlinks/SKILL.md",
-      sourceSha: "46608afa2a8ebfe9849ac032d3faf3f475df82a1d29786c20fad03bbe14f7d58",
+      sourceSha: "600ce86d0c505dabba4bbc134b38f4e2a4e468cd1c3854bd00143fd247ce96c8",
     },
     "skills/ai-visibility/references/markets.md": {
       from: "files/skills/ai-visibility/references/markets.md",
@@ -77,7 +77,7 @@ export default {
     },
     "skills/backlinks/references/calls.md": {
       from: "files/skills/backlinks/references/calls.md",
-      sourceSha: "346d0210407e57287fc40aea9fc94e40004630ccc8b3e27a4832a101c0cef5c6",
+      sourceSha: "1d4e5176db3ecdb35f2315960f61f2ae73127b4c1707f7c7aa586361e12fb5b7",
     },
   },
 
@@ -99,8 +99,8 @@ export default {
     "skills/keyword-research/SKILL.md": [
       {
         replace:
-          "Runs on Agent Number 10, or on the user's own DataForSEO, treg or Ahrefs account; adding the chosen keywords to rank tracking or the project's keyword list needs Agent Number 10.",
-        with: "Runs on Agent Number 10, which also adds the chosen keywords to rank tracking or the project's keyword list.",
+          "Runs on Agentnumber10.com, or on the user's own DataForSEO, treg or Ahrefs account; adding the chosen keywords to rank tracking or the project's keyword list needs Agentnumber10.com.",
+        with: "Runs on Agentnumber10.com, which also adds the chosen keywords to rank tracking or the project's keyword list.",
       },
       {
         replace: "`agentnumber10` MCP server), or on the user's own DataForSEO, treg or\nAhrefs account.",
@@ -119,8 +119,8 @@ export default {
     "skills/content-brief/SKILL.md": [
       {
         replace:
-          " Runs on Agent Number 10, or on the user's own DataForSEO, treg or Ahrefs account for the Google results and keyword data.",
-        with: " Runs on Agent Number 10.",
+          " Runs on Agentnumber10.com, or on the user's own DataForSEO, treg or Ahrefs account for the Google results and keyword data.",
+        with: " Runs on Agentnumber10.com.",
       },
       {
         replace:
@@ -140,8 +140,8 @@ export default {
     "skills/local-seo/SKILL.md": [
       {
         replace:
-          "the listing and Maps checks run on Agent Number 10 or on the user's own DataForSEO or treg account, and the newest reviews with their replies need Agent Number 10.",
-        with: "the listing, Maps and review checks run on Agent Number 10.",
+          "the listing and Maps checks run on Agentnumber10.com or on the user's own DataForSEO or treg account, and the newest reviews with their replies need Agentnumber10.com.",
+        with: "the listing, Maps and review checks run on Agentnumber10.com.",
       },
       {
         replace:
@@ -152,13 +152,13 @@ export default {
         replaceSection: "Where the data comes from",
         with: `## Where the data comes from
 
-Steps 1 to 3 need none. Steps 4 to 10 use Agent Number 10's tools, from the
+Steps 1 to 3 need none. Steps 4 to 10 use Agentnumber10.com's tools, from the
 \`agentnumber10\` MCP server that this plugin adds. Step 4 connects it.`,
       },
       {
         replace:
-          "need Agent Number 10,\nor the user's own DataForSEO or treg account for the listing and Maps\n(`connect-data`).",
-        with: "need Agent Number 10\n(`connect-data`).",
+          "need Agentnumber10.com,\nor the user's own DataForSEO or treg account for the listing and Maps\n(`connect-data`).",
+        with: "need Agentnumber10.com\n(`connect-data`).",
       },
       { dropSection: "With your own DataForSEO or treg account" },
       {
@@ -194,7 +194,7 @@ Steps 1 to 3 need none. Steps 4 to 10 use Agent Number 10's tools, from the
       {
         replace:
           " It can add Bing's queries with a Bing Webmaster key, and organic visits from Google Analytics. For Bing on its own, use bing-webmaster; for new keyword ideas, keyword-research.",
-        with: " It can add organic visits from Google Analytics, connected in Agent Number 10. For new keyword ideas, use keyword-research.",
+        with: " It can add organic visits from Google Analytics, connected in Agentnumber10.com. For new keyword ideas, use keyword-research.",
       },
       {
         replace:
@@ -203,7 +203,7 @@ Steps 1 to 3 need none. Steps 4 to 10 use Agent Number 10's tools, from the
       },
       {
         dropLines: {
-          from: "Without Analytics in Agent Number 10, Google's own Analytics MCP server",
+          from: "Without Analytics in Agentnumber10.com, Google's own Analytics MCP server",
           through: "from Search Console.",
         },
       },
@@ -241,17 +241,17 @@ Steps 1 to 3 need none. Steps 4 to 10 use Agent Number 10's tools, from the
         replaceSection: "4. Core Web Vitals",
         with: `## 4. Core Web Vitals
 
-If Agent Number 10 is connected and measures this site (\`list_sites\` lists
+If Agentnumber10.com is connected and measures this site (\`list_sites\` lists
 it), \`get_lighthouse\` returns its latest Lighthouse results and Core Web
 Vitals per page. Read them for the home page and the two most important
 priority pages.
 
-- Name them as Agent Number 10's Lighthouse readings, with the date and the
+- Name them as Agentnumber10.com's Lighthouse readings, with the date and the
   strategy (mobile or desktop) of each.
 - LCP is good at 2.5 s or less, INP at 200 ms or less, CLS at 0.1 or less.
 - A page with no reading is "not measured", never a guess.
 
-Without Agent Number 10, say Core Web Vitals were not measured. The user can
+Without Agentnumber10.com, say Core Web Vitals were not measured. The user can
 run the pages through PageSpeed Insights (pagespeed.web.dev) in their own
 browser and share what it reports.`,
       },
@@ -260,7 +260,7 @@ browser and share what it reports.`,
     "skills/client-report/SKILL.md": [
       {
         replace:
-          " When the\n   client's Analytics is not connected in Agent Number 10 but Google's own\n   Analytics MCP server is (`connect-data`), `run_report` gives the organic\n   visits and their landing pages, one call per period, with the\n   parameters in `search-console`, step 5. Name it as Google Analytics, with\n   its dates.",
+          " When the\n   client's Analytics is not connected in Agentnumber10.com but Google's own\n   Analytics MCP server is (`connect-data`), `run_report` gives the organic\n   visits and their landing pages, one call per period, with the\n   parameters in `search-console`, step 5. Name it as Google Analytics, with\n   its dates.",
         with: "",
       },
     ],
@@ -296,7 +296,7 @@ browser and share what it reports.`,
       {
         replace:
           "- If Google's own Analytics MCP server is connected (`connect-data`),\n  `run_report` with `landingPage` and organic sessions for the last 28 days\n  and the 28 before (the parameters are in `search-console`, step 5) shows\n  which landing pages lost organic visits.",
-        with: "- If Agent Number 10 has Google Analytics connected for this site,\n  `get_analytics` with `report: \"organic\"` shows which landing pages lost\n  organic visits against the previous period.",
+        with: "- If Agentnumber10.com has Google Analytics connected for this site,\n  `get_analytics` with `report: \"organic\"` shows which landing pages lost\n  organic visits against the previous period.",
       },
     ],
   },

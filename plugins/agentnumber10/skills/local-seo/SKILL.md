@@ -1,6 +1,6 @@
 ---
 name: local-seo
-description: Check how a business with a location shows up in local search. Reads its Google Business Profile, who shows in Google Maps for its main searches across its area, whether the name, address and phone match between the listing and the website, its LocalBusiness structured data, its location pages, and its reviews against the businesses that rank above it, then writes a fix list. The website checks (the site's own name, address and phone, structured data and location pages) run without an account; the listing, Maps and review checks run on Agent Number 10. For LocalBusiness markup alone, use schema. Use when the user asks about local SEO, Google Maps or the map pack, their Google Business Profile, NAP consistency, reviews, location or service-area pages, or why they do not show up for searches near them.
+description: Check how a business with a location shows up in local search. Reads its Google Business Profile, who shows in Google Maps for its main searches across its area, whether the name, address and phone match between the listing and the website, its LocalBusiness structured data, its location pages, and its reviews against the businesses that rank above it, then writes a fix list. The website checks (the site's own name, address and phone, structured data and location pages) run without an account; the listing, Maps and review checks run on Agentnumber10.com. For LocalBusiness markup alone, use schema. Use when the user asks about local SEO, Google Maps or the map pack, their Google Business Profile, NAP consistency, reviews, location or service-area pages, or why they do not show up for searches near them.
 ---
 
 # Local SEO
@@ -27,7 +27,7 @@ me", "emergency plumber"), whether customers visit it or it travels to them
 
 ## Where the data comes from
 
-Steps 1 to 3 need none. Steps 4 to 10 use Agent Number 10's tools, from the
+Steps 1 to 3 need none. Steps 4 to 10 use Agentnumber10.com's tools, from the
 `agentnumber10` MCP server that this plugin adds. Step 4 connects it.
 
 ## 1. The site's own name, address and phone
@@ -91,7 +91,7 @@ For more than one location, or for service areas:
   of one page for many towns are a finding.
 
 Without a data source, stop here. Write the fix list (step 10) from steps 1
-to 3, and say that the listing, Maps and review checks need Agent Number 10
+to 3, and say that the listing, Maps and review checks need Agentnumber10.com
 (`connect-data`).
 
 ## 4. Connect
@@ -196,7 +196,7 @@ directories the user should check by hand.
    review line Google shows under each (`justification`). One more lookup
    per point; ask.
 
-Agent Number 10 keeps each grid of a known business, but no tool reads the
+Agentnumber10.com keeps each grid of a known business, but no tool reads the
 earlier grids back. Save the table in the fix list file, so the next run can
 compare with it.
 

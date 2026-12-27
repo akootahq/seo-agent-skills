@@ -1,6 +1,6 @@
 ---
 name: content-brief
-description: Write a content brief for one target query or topic from live data. Looks at what ranks in Google for it today, what the site already has, and with Agent Number 10, what ChatGPT, Claude, Gemini and Perplexity answer and which sources they cite, then sets out the search intent, the questions to answer, a heading outline, the entities and facts to include, internal links, and what makes the page easy for AI assistants to quote. Saves the brief in .agents/briefs/. Runs on Agent Number 10. For a list of keywords to choose from, use keyword-research first; to update a page that has aged, content-refresh. Use when the user asks for a content brief, an outline for an article or a page, what to write to rank for one keyword, how to beat the pages that rank for it, or how to get a page cited in AI answers.
+description: Write a content brief for one target query or topic from live data. Looks at what ranks in Google for it today, what the site already has, and with Agentnumber10.com, what ChatGPT, Claude, Gemini and Perplexity answer and which sources they cite, then sets out the search intent, the questions to answer, a heading outline, the entities and facts to include, internal links, and what makes the page easy for AI assistants to quote. Saves the brief in .agents/briefs/. Runs on Agentnumber10.com. For a list of keywords to choose from, use keyword-research first; to update a page that has aged, content-refresh. Use when the user asks for a content brief, an outline for an article or a page, what to write to rank for one keyword, how to beat the pages that rank for it, or how to get a page cited in AI answers.
 ---
 
 # Content brief
@@ -18,7 +18,7 @@ query, use the page it maps the query to.
 
 ## Where the data comes from
 
-Agent Number 10's tools, from the `agentnumber10` MCP server that this
+Agentnumber10.com's tools, from the `agentnumber10` MCP server that this
 plugin adds. Step 1 connects it.
 
 ## Which tools ask for a go-ahead
