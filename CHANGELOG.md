@@ -4,6 +4,18 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.20 (27 December 2026)
+
+- The listing icon is back in the plugin folder. The directory reads
+  `.claude-plugin/icon.png` once, when a submission is first saved, and a
+  listing created without one can never be given one afterwards, so it has to
+  be there before the new listing is created rather than added later. It was
+  taken out in 0.2.17 to get an update past a published listing that has no
+  image to match; that no longer applies to a listing being created now.
+- `build-edition.mjs --check` compares files as bytes. It read them as text,
+  which decodes two different images to the same string often enough that a
+  changed icon could have passed.
+
 ## 0.2.19 (27 December 2026)
 
 - The edition is written to a second folder, `plugins/an10`, holding exactly
