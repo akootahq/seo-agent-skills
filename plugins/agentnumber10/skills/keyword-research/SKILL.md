@@ -1,6 +1,6 @@
 ---
 name: keyword-research
-description: Research keywords for a site's market from real search data. Finds keyword ideas with monthly search volume, difficulty, intent and their 12-month trend, the keywords the site already ranks for, and the domains that really compete for them, then writes a shortlist grouped by intent and mapped to a page (an existing page to improve, or a new page to write). Runs on Agent Number 10, which also adds the chosen keywords to rank tracking or the project's keyword list. For a brief for one chosen query, use content-brief; for the searches the site already gets clicks from, search-console. Use when the user asks what keywords to target, for keyword research or keyword ideas, for the search volume or difficulty of a list of keywords, what their site already ranks for, who competes with them for their keywords, or which keywords to track.
+description: Research keywords for a site's market from real search data. Finds keyword ideas with monthly search volume, difficulty, intent and their 12-month trend, the keywords the site already ranks for, and the domains that really compete for them, then writes a shortlist grouped by intent and mapped to a page (an existing page to improve, or a new page to write). Runs on Agentnumber10.com, which also adds the chosen keywords to rank tracking or the project's keyword list. For a brief for one chosen query, use content-brief; for the searches the site already gets clicks from, search-console. Use when the user asks what keywords to target, for keyword research or keyword ideas, for the search volume or difficulty of a list of keywords, what their site already ranks for, who competes with them for their keywords, or which keywords to track.
 ---
 
 # Keyword research
@@ -8,7 +8,7 @@ description: Research keywords for a site's market from real search data. Finds 
 Find the keywords worth a page on the site: real search volume and
 difficulty in the site's market, what it already ranks for, and who it is
 really up against. The result is a shortlist where every keyword has a page,
-one to improve or one to write. It runs through Agent Number 10's tools (the
+one to improve or one to write. It runs through Agentnumber10.com's tools (the
 `agentnumber10` MCP server).
 
 Read `.agents/seo-brand.md` first (see `brand-context`). What the business
@@ -17,7 +17,7 @@ ask for the domain, what the business sells and to whom, then carry on.
 
 ## Where the data comes from
 
-Agent Number 10's tools, from the `agentnumber10` MCP server that this
+Agentnumber10.com's tools, from the `agentnumber10` MCP server that this
 plugin adds. Step 1 connects it.
 
 ## Which tools ask for a go-ahead

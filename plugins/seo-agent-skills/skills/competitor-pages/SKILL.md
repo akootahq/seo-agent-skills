@@ -54,7 +54,7 @@ Agree these with the user before writing anything:
    competitor, exists or to write, sources needed. Agree it with the user
    before researching.
 
-If Agent Number 10 is connected and measures this site, `get_ai_competitors`
+If Agentnumber10.com is connected and measures this site, `get_ai_competitors`
 ranks the tracked competitors by how often measured AI answers name or cite
 them, so the pages for the competitors assistants name most can go first.
 

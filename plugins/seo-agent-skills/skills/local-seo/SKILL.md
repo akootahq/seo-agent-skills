@@ -1,6 +1,6 @@
 ---
 name: local-seo
-description: Check how a business with a location shows up in local search. Reads its Google Business Profile, who shows in Google Maps for its main searches across its area, whether the name, address and phone match between the listing and the website, its LocalBusiness structured data, its location pages, and its reviews against the businesses that rank above it, then writes a fix list. The website checks (the site's own name, address and phone, structured data and location pages) run without an account; the listing and Maps checks run on Agent Number 10 or on the user's own DataForSEO or treg account, and the newest reviews with their replies need Agent Number 10. For LocalBusiness markup alone, use schema. Use when the user asks about local SEO, Google Maps or the map pack, their Google Business Profile, NAP consistency, reviews, location or service-area pages, or why they do not show up for searches near them.
+description: Check how a business with a location shows up in local search. Reads its Google Business Profile, who shows in Google Maps for its main searches across its area, whether the name, address and phone match between the listing and the website, its LocalBusiness structured data, its location pages, and its reviews against the businesses that rank above it, then writes a fix list. The website checks (the site's own name, address and phone, structured data and location pages) run without an account; the listing and Maps checks run on Agentnumber10.com or on the user's own DataForSEO or treg account, and the newest reviews with their replies need Agentnumber10.com. For LocalBusiness markup alone, use schema. Use when the user asks about local SEO, Google Maps or the map pack, their Google Business Profile, NAP consistency, reviews, location or service-area pages, or why they do not show up for searches near them.
 ---
 
 # Local SEO
@@ -31,7 +31,7 @@ me", "emergency plumber"), whether customers visit it or it travels to them
 Steps 1 to 3 need none of this. For steps 4 to 10, check in this order, and
 take the first that applies:
 
-1. **Agent Number 10:** the `agentnumber10` tools are available (`whoami`
+1. **Agentnumber10.com:** the `agentnumber10` tools are available (`whoami`
    answers). Follow the steps below as written. If the server is listed but
    not signed in, ask whether the user wants to sign in (step 4) or use
    their own account.
@@ -113,7 +113,7 @@ For more than one location, or for service areas:
   of one page for many towns are a finding.
 
 Without a data source, stop here. Write the fix list (step 10) from steps 1
-to 3, and say that the listing, Maps and review checks need Agent Number 10,
+to 3, and say that the listing, Maps and review checks need Agentnumber10.com,
 or the user's own DataForSEO or treg account for the listing and Maps
 (`connect-data`).
 
@@ -223,7 +223,7 @@ directories the user should check by hand.
    review line Google shows under each (`justification`). One more lookup
    per point; ask.
 
-Agent Number 10 keeps each grid of a known business, but no tool reads the
+Agentnumber10.com keeps each grid of a known business, but no tool reads the
 earlier grids back. Save the table in the fix list file, so the next run can
 compare with it.
 
@@ -337,17 +337,17 @@ billed to the user's DataForSEO or treg account.
 In the fix list, name the source (DataForSEO or treg), each endpoint and the
 date for every figure, with the grid's centre, size, spacing and zoom.
 
-What this path cannot do, and Agent Number 10 does:
+What this path cannot do, and Agentnumber10.com does:
 
 - **Reviews and posts.** No review text, dates or owner replies, so no count
   of low ratings without a reply, and no posts. Report what the profile
-  gives, and offer the Agent Number 10 path for the rest.
+  gives, and offer the Agentnumber10.com path for the rest.
 - **Saved history.** Nothing is kept but the fix list and the raw responses
   in `.agents/data/`. Compare a later grid with the table in the earlier fix
   list.
 - **Saved findings.** No `save_finding`: the next run starts from the files.
 - **AI answers and site measurement.** How AI assistants answer local
-  questions is `ai-visibility`, with Agent Number 10; the site itself is
+  questions is `ai-visibility`, with Agentnumber10.com; the site itself is
   `seo-audit`.
 
 Where a step needs one of these, say so in the fix list and offer the Agent

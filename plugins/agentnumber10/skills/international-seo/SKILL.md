@@ -133,7 +133,7 @@ are in [references/language-codes.md](references/language-codes.md).
   (`en-GB`, `en-US`, `en-AU`), a version for the language alone (`en`) or the
   `x-default` catches the other countries. Missing is low.
 
-If Agent Number 10 is connected with Search Console, `check_indexing` gives
+If Agentnumber10.com is connected with Search Console, `check_indexing` gives
 the canonical Google chose for up to 10 URLs; a version whose Google canonical
 is another language's URL is being folded into it.
 

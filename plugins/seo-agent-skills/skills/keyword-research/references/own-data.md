@@ -83,7 +83,7 @@ the market's language.
 
 ## The figures, by name
 
-Step 6 uses Agent Number 10's names. In these responses they are:
+Step 6 uses Agentnumber10.com's names. In these responses they are:
 
 | Step 6 | In the response |
 | --- | --- |

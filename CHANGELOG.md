@@ -4,6 +4,19 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.18 (27 December 2026)
+
+- One name everywhere. The listings on Claude and on ChatGPT, the Claude Code
+  marketplace and the agents manifest all read
+  "SEO & AI Visibility Optimizer - Agentnumber10.com", and the developer on
+  each is Agentnumber10.com. The skills say the same name in their own text,
+  so what a listing promises and what a skill says now agree.
+- The READMEs no longer describe a second, free MCP server. That server was
+  removed in 0.2.15, but both files still explained how to use it, and the
+  listing README contradicted itself within a few lines. The single server at
+  `https://app.agentnumber10.com/mcp` answers the one-page checks without an
+  account, and its other tools ask you to sign in.
+
 ## 0.2.17 (27 December 2026)
 
 - No icon in the plugin, and no other image or font. The directory refuses an

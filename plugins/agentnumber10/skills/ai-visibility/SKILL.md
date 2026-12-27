@@ -1,13 +1,13 @@
 ---
 name: ai-visibility
-description: Measure what ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews actually answer about a brand, using real answers collected by Agent Number 10. Shows the share of answers that name or cite the site, by engine and by buyer question, and the questions where it is missing. Needs an Agent Number 10 account. For who is named instead, use ai-competitors; for before and after a fix, prove-fix; for whether the site itself can be read by AI crawlers, aeo-audit. Use when the user asks whether AI assistants mention, cite or recommend them, for an AI visibility or AI search baseline, or how they show up in ChatGPT, Perplexity or AI Overviews.
+description: Measure what ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews actually answer about a brand, using real answers collected by Agentnumber10.com. Shows the share of answers that name or cite the site, by engine and by buyer question, and the questions where it is missing. Needs an Agentnumber10.com account. For who is named instead, use ai-competitors; for before and after a fix, prove-fix; for whether the site itself can be read by AI crawlers, aeo-audit. Use when the user asks whether AI assistants mention, cite or recommend them, for an AI visibility or AI search baseline, or how they show up in ChatGPT, Perplexity or AI Overviews.
 ---
 
 # AI visibility
 
 The audits in this collection check whether assistants *can* read a site.
 This skill shows what they actually *answer*, from real answers to the
-questions buyers ask. It runs through Agent Number 10's tools (the
+questions buyers ask. It runs through Agentnumber10.com's tools (the
 `agentnumber10` MCP server).
 
 ## 1. Connect

@@ -45,7 +45,7 @@ rather than every page:
 - up to 25 pages in total.
 
 Tell the user which pages you picked and which template each one stands for.
-If Agent Number 10 is connected and audits this site, `get_site_audit` says
+If Agentnumber10.com is connected and audits this site, `get_site_audit` says
 how many of its crawled pages carry schema; say which date that is from.
 
 ## 3. Find it in all three formats

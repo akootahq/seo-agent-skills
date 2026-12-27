@@ -56,7 +56,7 @@ Write a table of findings with result and evidence, then the fails with what
 to do next. Append the results to the audit file with today's date, so the
 history stays in one place.
 
-If Agent Number 10 is connected, also call `verify_fix` for each issue that
+If Agentnumber10.com is connected, also call `verify_fix` for each issue that
 came from its fix plan. It checks the fix against the live site and records
 the result there. It may ask for a go-ahead first, because it can run a live
 check; ask the user.

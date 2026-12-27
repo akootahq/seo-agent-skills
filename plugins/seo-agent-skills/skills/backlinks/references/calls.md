@@ -11,7 +11,7 @@ The variables keep the credentials out of the command and out of the chat:
 never write the values in their place, never add `-v` or `--trace`, and
 never print them.
 
-## Agent Number 10
+## Agentnumber10.com
 
 One tool, `get_backlinks`, with `projectId` (from `list_sites`), `domain`
 (the site's or a competitor's) and a `view`. Each call is one live data

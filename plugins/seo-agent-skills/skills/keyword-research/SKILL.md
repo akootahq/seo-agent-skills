@@ -1,6 +1,6 @@
 ---
 name: keyword-research
-description: Research keywords for a site's market from real search data. Finds keyword ideas with monthly search volume, difficulty, intent and their 12-month trend, the keywords the site already ranks for, and the domains that really compete for them, then writes a shortlist grouped by intent and mapped to a page (an existing page to improve, or a new page to write). Runs on Agent Number 10, or on the user's own DataForSEO, treg or Ahrefs account; adding the chosen keywords to rank tracking or the project's keyword list needs Agent Number 10. For a brief for one chosen query, use content-brief; for the searches the site already gets clicks from, search-console. Use when the user asks what keywords to target, for keyword research or keyword ideas, for the search volume or difficulty of a list of keywords, what their site already ranks for, who competes with them for their keywords, or which keywords to track.
+description: Research keywords for a site's market from real search data. Finds keyword ideas with monthly search volume, difficulty, intent and their 12-month trend, the keywords the site already ranks for, and the domains that really compete for them, then writes a shortlist grouped by intent and mapped to a page (an existing page to improve, or a new page to write). Runs on Agentnumber10.com, or on the user's own DataForSEO, treg or Ahrefs account; adding the chosen keywords to rank tracking or the project's keyword list needs Agentnumber10.com. For a brief for one chosen query, use content-brief; for the searches the site already gets clicks from, search-console. Use when the user asks what keywords to target, for keyword research or keyword ideas, for the search volume or difficulty of a list of keywords, what their site already ranks for, who competes with them for their keywords, or which keywords to track.
 ---
 
 # Keyword research
@@ -8,7 +8,7 @@ description: Research keywords for a site's market from real search data. Finds 
 Find the keywords worth a page on the site: real search volume and
 difficulty in the site's market, what it already ranks for, and who it is
 really up against. The result is a shortlist where every keyword has a page,
-one to improve or one to write. It runs through Agent Number 10's tools (the
+one to improve or one to write. It runs through Agentnumber10.com's tools (the
 `agentnumber10` MCP server), or on the user's own DataForSEO, treg or
 Ahrefs account.
 
@@ -20,7 +20,7 @@ ask for the domain, what the business sells and to whom, then carry on.
 
 Check in this order, and take the first that applies:
 
-1. **Agent Number 10:** the `agentnumber10` tools are available (`whoami`
+1. **Agentnumber10.com:** the `agentnumber10` tools are available (`whoami`
    answers). Follow the steps below as written. If the server is listed but
    not signed in, ask whether the user wants to sign in (step 1) or use
    their own account.
@@ -282,7 +282,7 @@ or treg account.
 In the shortlist file, name the source (DataForSEO or treg), the endpoint and
 the date for every figure.
 
-What this path cannot do, and Agent Number 10 does:
+What this path cannot do, and Agentnumber10.com does:
 
 - **Saved history.** Each run starts again. The shortlist files and the raw
   responses in `.agents/data/` are the only record.
@@ -290,7 +290,7 @@ What this path cannot do, and Agent Number 10 does:
   has no equivalent. List the keywords worth tracking in the shortlist file.
 - **AI answers across 5 engines.** `get_ai_prompts` has no equivalent: the
   questions measured in ChatGPT, Claude, Perplexity, Gemini and Google AI
-  Overviews come only from Agent Number 10.
+  Overviews come only from Agentnumber10.com.
 - **Site measurement.** No Search Console report through the tools (an
   export works), no `get_content_gaps` against tracked competitors, and no
   `get_keywords_for_site` judged from the site's content.

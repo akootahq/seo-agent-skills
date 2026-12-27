@@ -45,7 +45,7 @@ Accuracy is the reason to refresh.
   put the pages that lost the most clicks first. Without one, say that decay
   was not measured: this skill finds what is out of date, not what lost
   traffic.
-- If Agent Number 10 is connected and has Search Console connected for this
+- If Agentnumber10.com is connected and has Search Console connected for this
   site, `get_search_console_report` with `dimension: "page"` shows which
   pages earn clicks and impressions, so those can be refreshed first.
 - If Google's own Analytics MCP server is connected (`connect-data`),

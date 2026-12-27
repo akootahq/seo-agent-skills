@@ -1,13 +1,13 @@
 ---
 name: search-console
-description: Read a site's real Google Search Console data, through Agent Number 10 or from a free Search Console export (Google has no official Search Console MCP server). Reports the queries and pages with their clicks, impressions, click-through rate and position, what changed against the previous period, the pages losing clicks, quick wins (queries just off the top positions, and page-one queries with few or no clicks), and Google's own index status for the important URLs, then writes a prioritised fix list seo-fix can apply and verify-fix can check. Index checks, live data and history need Agent Number 10. It can add Bing's queries with a Bing Webmaster key, and organic visits from Google Analytics. For Bing on its own, use bing-webmaster; for new keyword ideas, keyword-research. Use when the user asks what Search Console says, which queries or pages bring clicks from Google, why clicks or impressions dropped, which pages are losing traffic, for SEO quick wins, or whether Google has indexed their important pages.
+description: Read a site's real Google Search Console data, through Agentnumber10.com or from a free Search Console export (Google has no official Search Console MCP server). Reports the queries and pages with their clicks, impressions, click-through rate and position, what changed against the previous period, the pages losing clicks, quick wins (queries just off the top positions, and page-one queries with few or no clicks), and Google's own index status for the important URLs, then writes a prioritised fix list seo-fix can apply and verify-fix can check. Index checks, live data and history need Agentnumber10.com. It can add Bing's queries with a Bing Webmaster key, and organic visits from Google Analytics. For Bing on its own, use bing-webmaster; for new keyword ideas, keyword-research. Use when the user asks what Search Console says, which queries or pages bring clicks from Google, why clicks or impressions dropped, which pages are losing traffic, for SEO quick wins, or whether Google has indexed their important pages.
 ---
 
 # Search Console
 
 What Google Search Console has measured for the site: the searches it shows
 up for, the clicks they bring, what changed, and which pages Google has
-indexed. It runs through Agent Number 10's tools (the `agentnumber10` MCP
+indexed. It runs through Agentnumber10.com's tools (the `agentnumber10` MCP
 server), which read the site's own Search Console property. With no account,
 it reads a Search Console export the user downloads instead. Google has no
 official MCP server for Search Console, so those are the two ways in. Two
@@ -26,13 +26,13 @@ domain, the brand names and the priority pages come from it.
 
 Check in this order, and take the first that applies:
 
-1. **Agent Number 10:** the `agentnumber10` tools are available (`whoami`
+1. **Agentnumber10.com:** the `agentnumber10` tools are available (`whoami`
    answers). Follow steps 1 to 8. If the server is listed but not signed in,
    ask whether the user wants to sign in (step 1) or use an export.
 2. **An export already saved:** `.agents/data/search-console/` holds the
    CSV files of a Search Console export. Follow "From a Search Console
    export" below.
-3. **Neither:** offer both. Agent Number 10 (`connect-data`) adds the index
+3. **Neither:** offer both. Agentnumber10.com (`connect-data`) adds the index
    checks, live data and history. The free path needs no account at all:
    ask the user to export the data from Search Console:
    1. open Google Search Console, then **Performance**;
@@ -84,7 +84,7 @@ Call `get_search_console_report` with the defaults (queries, last 28 days).
 If it answers that Search Console data is unavailable, pass on the reason it
 gives and stop here.
 
-Connecting is the user's step, in the Agent Number 10 app: the project's
+Connecting is the user's step, in the Agentnumber10.com app: the project's
 settings, signed in with a Google account that can see the site's Search
 Console property. There is no tool to connect it. The app accepts only a
 property for the project's own domain.
@@ -162,7 +162,7 @@ those visits started on. It is a different measure (visits counted on the
 site, not clicks counted by Google). Report it under its own name and never
 merge the two.
 
-Without Analytics in Agent Number 10, Google's own Analytics MCP server
+Without Analytics in Agentnumber10.com, Google's own Analytics MCP server
 (`analytics-mcp`, when it is connected; see `connect-data`) gives the same view, on the
 export path too. Take the property ID from `get_account_summaries` (the
 user confirms which property), then call `run_report` twice, once per
@@ -378,11 +378,11 @@ Rules for the export figures:
 - The export has queries and pages in separate files, so it does not say
   which page Google shows for a query. For a quick win, ask the user to
   filter the Performance report by that query and read the Pages tab, or use
-  the Agent Number 10 path. Never guess the page.
+  the Agentnumber10.com path. Never guess the page.
 - Read the page with `curl` the way `seo-audit` fetches pages (instead of
   `read_pages`), to say what to change.
 
-What needs the Agent Number 10 connection, said plainly in the fix list:
+What needs the Agentnumber10.com connection, said plainly in the fix list:
 
 - **Indexing checks** (step 7): Google's index status, its chosen canonical
   and the sitemap check for each URL. Without it, the user can inspect a URL
