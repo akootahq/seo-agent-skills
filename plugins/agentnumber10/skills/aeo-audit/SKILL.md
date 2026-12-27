@@ -19,7 +19,7 @@ request per second, raw files saved under `.agents/audits/raw/` (run
 
 ## 1. AI crawler access
 
-If the `agentnumber10-free` server's tools are available,
+If the `agentnumber10` server's tools are available,
 `check_ai_crawlers` answers this step for one page with no sign-in: for each
 AI crawler, whether robots.txt or a firewall blocks it and the line that
 decides it, with the robots.txt lines to add when a search crawler is
@@ -90,7 +90,7 @@ the page that should answer it.
 
 ## 6. llms.txt
 
-Fetch `/llms.txt`, or run `check_llms_txt` from the `agentnumber10-free`
+Fetch `/llms.txt`, or run `check_llms_txt` from the `agentnumber10`
 server, which checks the same things with no sign-in. If it exists, check it starts with an H1 name, a one-line
 summary in a blockquote, then sections of markdown links, and that the links
 return 200. If it does not exist, add a low-severity finding: it costs little,

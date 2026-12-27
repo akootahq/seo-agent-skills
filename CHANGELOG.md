@@ -4,6 +4,24 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.15 (27 December 2026)
+
+- The second server is gone, and nothing is lost by it. `agentnumber10`
+  itself now answers `check_page`, `check_ai_crawlers` and `check_llms_txt`
+  with no account, and asks to sign in only for the tools that read your own
+  workspace, so `agentnumber10-free` had become a duplicate of checks the one
+  server already served. Listing both showed each of those three checks
+  twice.
+- The Claude directory listing is named for what it does: "SEO & AEO Audit,
+  Keyword Research & AI Visibility by agentnumber10.com". Every plugin that
+  the directory's search returns for a term has that term in its NAME, and
+  the description does not rank it at all.
+- An icon, which the directory reported missing. The build copies text only,
+  so it never carried one.
+- The four fields the directory does not recognise are gone from the
+  edition's manifest: `privacyPolicyUrl`, `termsOfServiceUrl`, `supportUrl`
+  and `documentationUrl`.
+
 ## 0.2.14 (26 December 2026)
 
 - A second server, `agentnumber10-free`, whose checks need no account:
