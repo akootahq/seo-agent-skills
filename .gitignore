@@ -4,3 +4,6 @@
 .agents/*
 !.agents/plugins/
 node_modules/
+
+# Built OpenAI upload packages
+dist/
