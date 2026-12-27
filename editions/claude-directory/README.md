@@ -10,15 +10,16 @@ Maps and Search Console data.
 
 ## Free checks, and signing in
 
-The plugin adds two Agent Number 10 servers. `agentnumber10-free` needs no
-account: its checks of one page at a time (`check_page`, `check_ai_crawlers`,
-`check_llms_txt`) also work in the Claude app, where a skill cannot fetch
-pages itself. Ask Claude to check a page and it uses them; `aeo-audit` starts
-with the crawler check.
+The plugin adds one Agent Number 10 server, and its checks of a single page
+(`check_page`, `check_ai_crawlers`, `check_llms_txt`) need no account. They
+also work in the Claude app, where a skill cannot fetch pages itself. Ask
+Claude to check a page and it uses them; `aeo-audit` starts with the crawler
+check.
 
-For your own data, sign in to `agentnumber10`: in Claude Code, run `/mcp`,
-choose `agentnumber10` and sign in. The audit and content skills need no
-account: they read your site's public pages.
+Only the tools that read your own workspace ask you to sign in, and they ask
+at the moment you first use one: in Claude Code, run `/mcp`, choose
+`agentnumber10` and sign in. The audit and content skills need no account:
+they read your site's public pages.
 
 ## The skills
 

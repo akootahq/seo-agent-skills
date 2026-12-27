@@ -1,7 +1,7 @@
 {
   "name": "agentnumber10",
-  "displayName": "Agent Number 10",
-  "description": "SEO and AI search (AEO/GEO): free page, AI crawler and llms.txt checks with no account, and with your Agent Number 10 account, audits that end in a pull request, each fix checked on the live site, and keyword, backlink, Search Console, local and AI answer data.",
+  "displayName": "SEO & AEO Audit, Keyword Research & AI Visibility by agentnumber10.com",
+  "description": "Free page, AI crawler and llms.txt checks with no account. With an account: site audits that end in a pull request you review and merge, each fix then checked on the live site, plus keyword research, backlinks, rank tracking, Google Search Console, local SEO, and how ChatGPT, Claude, Gemini, Perplexity and Google AI Overviews answer about your brand.",
   "author": {
     "name": "Agent Number 10",
     "url": "https://agentnumber10.com"
@@ -9,10 +9,6 @@
   "homepage": "https://github.com/akootahq/seo-agent-skills",
   "repository": "https://github.com/akootahq/seo-agent-skills",
   "license": "MIT",
-  "privacyPolicyUrl": "https://agentnumber10.com/privacy",
-  "termsOfServiceUrl": "https://agentnumber10.com/terms",
-  "supportUrl": "https://github.com/akootahq/seo-agent-skills/issues",
-  "documentationUrl": "https://agentnumber10.com/tools/seo-agent-skills",
   "keywords": [
     "seo",
     "seo-audit",
@@ -28,11 +24,7 @@
     "agentnumber10": {
       "type": "http",
       "url": "https://app.agentnumber10.com/mcp"
-    },
-    "agentnumber10-free": {
-      "type": "http",
-      "url": "https://app.agentnumber10.com/mcp/free"
     }
   },
-  "version": "0.2.14"
+  "version": "0.2.15"
 }

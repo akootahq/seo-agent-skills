@@ -23,12 +23,14 @@ const dataFromAgentNumber10 = (connectStep) => `## Where the data comes from
 Agent Number 10's tools, from the \`agentnumber10\` MCP server that this
 plugin adds. Step ${connectStep} connects it.`;
 
-// The free checks: the plugin's second server, open to anyone. In the Claude
-// app a skill cannot fetch pages itself, so these are how it reads one. Only
-// aeo-audit is told about them: page-check and llms-txt contain web
-// addresses, and the directory can hold an update that edits such a file.
-// Claude finds check_page and check_llms_txt from their own descriptions.
-const freeCrawlerCheck = `If the \`agentnumber10-free\` server's tools are available,
+// The free checks. They used to need a second server; the one
+// `agentnumber10` server now serves them to anyone, with no sign-in, and only
+// the tools that read a workspace ask to sign in. In the Claude app a skill
+// cannot fetch pages itself, so these are how it reads one. Only aeo-audit is
+// told about them: page-check and llms-txt contain web addresses, and the
+// directory can hold an update that edits such a file. Claude finds
+// check_page and check_llms_txt from their own descriptions.
+const freeCrawlerCheck = `If the \`agentnumber10\` server's tools are available,
 \`check_ai_crawlers\` answers this step for one page with no sign-in: for each
 AI crawler, whether robots.txt or a firewall blocks it and the line that
 decides it, with the robots.txt lines to add when a search crawler is
@@ -90,7 +92,7 @@ export default {
       },
       {
         replace: "## 6. llms.txt\n\nFetch `/llms.txt`.",
-        with: "## 6. llms.txt\n\nFetch `/llms.txt`, or run `check_llms_txt` from the `agentnumber10-free`\nserver, which checks the same things with no sign-in.",
+        with: "## 6. llms.txt\n\nFetch `/llms.txt`, or run `check_llms_txt` from the `agentnumber10`\nserver, which checks the same things with no sign-in.",
       },
     ],
 
