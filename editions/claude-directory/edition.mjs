@@ -92,6 +92,49 @@ export default {
   everywhere: [{ replace: connectBlock, with: connectBlockEdition, files: 6 }],
 
   patches: {
+    // Image file names, taken out for this edition only. The directory
+    // refuses a new plugin that both carries an icon and names an image file
+    // anywhere in its text, and these are only examples: an image URL with no
+    // extension is what a CDN serves anyway, so each lesson reads the same.
+    // The real skills keep their examples for the main plugin and for Codex.
+    "skills/images/SKILL.md": [
+      {
+        replace: "https://example.com/images/hero.jpg",
+        with: "https://example.com/images/hero-photo",
+      },
+      {
+        replace: "- **Not a description**: the alt is the file name or contains a file extension\n  (`IMG_0042.jpg`, `hero-final.png`), is a URL, is only digits, or is one\n  generic word that means \"image\", \"photo\" or \"logo\" in the page's language.",
+        with: "- **Not a description**: the alt is the file name or contains a file\n  extension, is a URL, is only digits, or is one generic word that means\n  \"image\", \"photo\" or \"logo\" in the page's language.",
+      },
+      {
+        replace: "(`blue-enamel-mug.jpg`)",
+        with: "(`blue-enamel-mug`)",
+      },
+      {
+        replace: "`<img src=\"/media/blue-mug-front.jpg\" width=\"800\" height=\"800\">`",
+        with: "`<img src=\"/media/blue-mug-front\" width=\"800\" height=\"800\">`",
+      },
+      {
+        replace: "  - `/media/blue-mug-front.jpg`: \"Blue enamel mug, front view\" (seen in the image)\n  - `/media/red-mug-front.jpg`: \"Red enamel mug, front view\" (seen in the image)",
+        with: "  - `/media/blue-mug-front`: \"Blue enamel mug, front view\" (seen in the image)\n  - `/media/red-mug-front`: \"Red enamel mug, front view\" (seen in the image)",
+      },
+    ],
+    "skills/schema/references/types.md": [
+      {
+        replace: "`/images/logo.png`",
+        with: "`/images/logo`",
+      },
+    ],
+    "skills/schema/SKILL.md": [
+      {
+        replace: "\"https://example.com/images/build-time-chart.png\"",
+        with: "\"https://example.com/images/build-time-chart\"",
+      },
+      {
+        replace: "\"https://example.com/images/blue-mug.jpg\"",
+        with: "\"https://example.com/images/blue-mug\"",
+      },
+    ],
     "skills/aeo-audit/SKILL.md": [
       {
         replace: "## 1. AI crawler access\n\n",

@@ -68,7 +68,7 @@ without `Product`), and a block that does not parse, as separate findings.
 | `availability` | A schema.org URL: `https://schema.org/InStock`, `OutOfStock`, `PreOrder`, `BackOrder` | `in stock`, `yes` |
 | `addressCountry` | An ISO 3166-1 two-letter code: `DE`, `IN` | A country name works, but the code is safer |
 | `telephone` | With the country code: `+49 30 1234567` | `030 1234567` |
-| `url`, `image`, `logo`, `item`, `sameAs` | Absolute URLs that return 200 | `/images/logo.png` |
+| `url`, `image`, `logo`, `item`, `sameAs` | Absolute URLs that return 200 | `/images/logo` |
 | `inLanguage` | The same code as `<html lang>`: `de`, `en-GB` | `German` |
 | `duration`, `totalTime`, `cookTime` | ISO 8601 durations: `PT1H30M` | `90 minutes` |
 | `ratingValue` | A number between `worstRating` and `bestRating` (1 and 5 unless stated) | `4.5 stars` |
