@@ -41,6 +41,13 @@ export default {
   source: "plugins/seo-agent-skills",
   target: "plugins/agentnumber10",
 
+  // The same build, written a second time. The directory fixes a submission's
+  // repository and path when it is created and never lets them move, and a
+  // published listing cannot be renamed, so the listing carrying the current
+  // name has to be a new submission at a path of its own. Both folders hold
+  // the same plugin; plugins/agentnumber10 goes once its listing does.
+  extraTargets: ["plugins/an10"],
+
   // Bing Webmaster Tools works only with the user's own key.
   excludeSkills: ["bing-webmaster"],
 

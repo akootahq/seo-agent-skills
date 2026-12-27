@@ -41,6 +41,7 @@ const root = join(dirname(new URL(import.meta.url).pathname), "..");
 const editionDir = join(root, "editions/claude-directory");
 const sourceDir = join(root, edition.source);
 const targetDir = join(root, edition.target);
+const extraDirs = (edition.extraTargets ?? []).map((t) => join(root, t));
 const problems = [];
 const fail = (where, message) => problems.push(`${where}: ${message}`);
 
@@ -196,14 +197,22 @@ function build(outDir) {
 const check = process.argv.includes("--check");
 const out = check ? mkdtempSync(join(tmpdir(), "edition-")) : targetDir;
 build(out);
+if (!check) {
+  for (const dir of extraDirs) {
+    rmSync(dir, { recursive: true, force: true });
+    cpSync(out, dir, { recursive: true });
+  }
+}
 if (check && problems.length === 0) {
   const listing = (dir) => (existsSync(dir) ? files(dir).map((f) => relative(dir, f)).sort() : []);
   const want = listing(out);
-  const have = listing(targetDir);
-  for (const rel of new Set([...want, ...have])) {
-    const a = want.includes(rel) ? readFileSync(join(out, rel), "utf8") : null;
-    const b = have.includes(rel) ? readFileSync(join(targetDir, rel), "utf8") : null;
-    if (a !== b) fail(`${edition.target}/${rel}`, "is out of date; run node scripts/build-edition.mjs");
+  for (const [name, dir] of [[edition.target, targetDir], ...(edition.extraTargets ?? []).map((n, i) => [n, extraDirs[i]])]) {
+    const have = listing(dir);
+    for (const rel of new Set([...want, ...have])) {
+      const a = want.includes(rel) ? readFileSync(join(out, rel), "utf8") : null;
+      const b = have.includes(rel) ? readFileSync(join(dir, rel), "utf8") : null;
+      if (a !== b) fail(`${name}/${rel}`, "is out of date; run node scripts/build-edition.mjs");
+    }
   }
 }
 if (check) rmSync(out, { recursive: true, force: true });
@@ -211,4 +220,5 @@ if (problems.length > 0) {
   console.error(problems.map((p) => `✗ ${p}`).join("\n"));
   process.exit(1);
 }
-console.log(check ? `✓ ${edition.target} is up to date` : `✓ built ${edition.target}`);
+const built = [edition.target, ...(edition.extraTargets ?? [])].join(" and ");
+console.log(check ? `✓ ${built} up to date` : `✓ built ${built}`);
