@@ -171,6 +171,14 @@ function build(outDir) {
   );
   cpSync(join(editionDir, "README.md"), join(outDir, "README.md"));
 
+  // The listing's icon. A directory entry shows one, and the plugin folder is
+  // otherwise text only, so it has to be copied on purpose or it never reaches
+  // the edition. It is read once, when a submission is first saved: a listing
+  // created without one can never be given one.
+  const icon = join(sourceDir, ".claude-plugin/icon.png");
+  if (!existsSync(icon)) fail(".claude-plugin/icon.png", "the main plugin has no icon for the edition to carry");
+  cpSync(icon, join(outDir, ".claude-plugin/icon.png"));
+
   // No icon, and no other image or font, on purpose. The directory's check
   // refuses an update whose images differ from the live version's at all, and
   // the live version has none, so shipping one blocks the release. The listing
@@ -209,9 +217,13 @@ if (check && problems.length === 0) {
   for (const [name, dir] of [[edition.target, targetDir], ...(edition.extraTargets ?? []).map((n, i) => [n, extraDirs[i]])]) {
     const have = listing(dir);
     for (const rel of new Set([...want, ...have])) {
-      const a = want.includes(rel) ? readFileSync(join(out, rel), "utf8") : null;
-      const b = have.includes(rel) ? readFileSync(join(dir, rel), "utf8") : null;
-      if (a !== b) fail(`${name}/${rel}`, "is out of date; run node scripts/build-edition.mjs");
+      // Bytes, not text: the icon is a PNG, and reading it as utf8 would make
+      // two different images compare equal once they decoded the same way.
+      const a = want.includes(rel) ? readFileSync(join(out, rel)) : null;
+      const b = have.includes(rel) ? readFileSync(join(dir, rel)) : null;
+      if (a === null || b === null ? a !== b : !a.equals(b)) {
+        fail(`${name}/${rel}`, "is out of date; run node scripts/build-edition.mjs");
+      }
     }
   }
 }
