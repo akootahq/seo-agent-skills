@@ -171,13 +171,11 @@ function build(outDir) {
   );
   cpSync(join(editionDir, "README.md"), join(outDir, "README.md"));
 
-  // The listing's icon. A directory entry shows one, and the plugin folder is
-  // otherwise text only, so it has to be copied on purpose or it never reaches
-  // the edition. It is read once, when a submission is first saved: a listing
-  // created without one can never be given one.
-  const icon = join(sourceDir, ".claude-plugin/icon.png");
-  if (!existsSync(icon)) fail(".claude-plugin/icon.png", "the main plugin has no icon for the edition to carry");
-  cpSync(icon, join(outDir, ".claude-plugin/icon.png"));
+  // No image or font goes in the plugin folder. The directory refuses a new
+  // plugin that carries one, whatever else is in it, and a plugin that ships
+  // an image cannot change its text afterwards. The listing's icon is taken
+  // from the repository once, when the submission is created, and the
+  // directory keeps and reviews its own copy, so the folder needs none.
 
   // No icon, and no other image or font, on purpose. The directory's check
   // refuses an update whose images differ from the live version's at all, and

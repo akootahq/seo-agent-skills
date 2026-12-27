@@ -4,6 +4,16 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.23 (27 December 2026)
+
+- No image or font ships in the plugin folder. The directory refuses a new
+  plugin that carries one, and a plugin that does ship one cannot change its
+  text afterwards, which would freeze every skill. The listing's icon is read
+  from the repository once, when the submission is created, and the directory
+  keeps and reviews its own copy, so removing the file does not remove the
+  icon a listing shows. It also restores the old listing's updates, which the
+  file had blocked by making its images differ from the live version's.
+
 ## 0.2.22 (27 December 2026)
 
 - A third build path, `plugins/an10-directory`. The directory reads a
