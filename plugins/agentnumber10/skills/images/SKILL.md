@@ -31,7 +31,7 @@ Fetch each image you check once, with the `Accept` header a browser sends,
 because many sites and image services pick the format from it:
 
 ```sh
-curl -sSL -A "Mozilla/5.0 (compatible; seo-agent-skills/0.2; +https://github.com/akootahq/seo-agent-skills)" -H "Accept: image/avif,image/webp,image/apng,image/*,*/*;q=0.8" -D .agents/audits/raw/img-home-hero.headers -o .agents/audits/raw/img-home-hero.bin https://example.com/images/hero.jpg
+curl -sSL -A "Mozilla/5.0 (compatible; seo-agent-skills/0.2; +https://github.com/akootahq/seo-agent-skills)" -H "Accept: image/avif,image/webp,image/apng,image/*,*/*;q=0.8" -D .agents/audits/raw/img-home-hero.headers -o .agents/audits/raw/img-home-hero.bin https://example.com/images/hero-photo
 ```
 
 - Write each request as a single `curl` command on one line, as above, saving
@@ -112,9 +112,9 @@ Judge alt text in the page's own language. Do not use a list of English words.
 
 - **Missing**: a content image with no `alt` attribute at all, or an empty
   `alt=""` on one of the clearly content images named in step 4.
-- **Not a description**: the alt is the file name or contains a file extension
-  (`IMG_0042.jpg`, `hero-final.png`), is a URL, is only digits, or is one
-  generic word that means "image", "photo" or "logo" in the page's language.
+- **Not a description**: the alt is the file name or contains a file
+  extension, is a URL, is only digits, or is one generic word that means
+  "image", "photo" or "logo" in the page's language.
 - **The same alt on different images**: one text on several different
   `src` values, or the page title repeated on every image.
 - **Stuffed**: a list of keywords, or the same phrase repeated, instead of a
@@ -176,7 +176,7 @@ gives each page's latest LCP and CLS; say which date they are from.
 
 A descriptive file name is a small hint to search engines. Words in the
 page's language, separated by hyphens, describing the image
-(`blue-enamel-mug.jpg`). Report names that are a camera's or a tool's default:
+(`blue-enamel-mug`). Report names that are a camera's or a tool's default:
 a prefix and a number (`IMG_0042`, `DSC01234`), a long random string, or only
 digits. Do not report names a build tool or image service generates from the
 original (hashed asset names, an image service URL with the original name in a
@@ -196,14 +196,14 @@ on one template into one finding, and list the images under it:
 ### IMG-01 Product photos have no alt text (medium)
 
 - Pages: https://example.com/products/blue-mug, https://example.com/products/red-mug (the product template)
-- Evidence: `<img src="/media/blue-mug-front.jpg" width="800" height="800">`
+- Evidence: `<img src="/media/blue-mug-front" width="800" height="800">`
   with no `alt` attribute, and the same on all 6 product pages checked
 - Why it matters: search engines use alt text, with the page around it, to
   understand what an image shows, and screen readers read it out
 - Change: set `alt` on the gallery images from the product name and what the
   photo shows. Suggested:
-  - `/media/blue-mug-front.jpg`: "Blue enamel mug, front view" (seen in the image)
-  - `/media/red-mug-front.jpg`: "Red enamel mug, front view" (seen in the image)
+  - `/media/blue-mug-front`: "Blue enamel mug, front view" (seen in the image)
+  - `/media/red-mug-front`: "Red enamel mug, front view" (seen in the image)
 - Passes when: on each listed page, every `<img>` in the product gallery has
   an `alt` that is not empty and is not the file name
 ```

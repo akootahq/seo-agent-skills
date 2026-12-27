@@ -209,7 +209,7 @@ An article page, as an example:
         "name": "Jane Smith",
         "url": "https://example.com/team/jane-smith"
       },
-      "image": "https://example.com/images/build-time-chart.png",
+      "image": "https://example.com/images/build-time-chart",
       "publisher": { "@id": "https://example.com/#organization" },
       "mainEntityOfPage": "https://example.com/blog/build-time"
     },
@@ -263,7 +263,7 @@ highest severity first, numbered `SCH-01`, `SCH-02` and so on:
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Blue mug",
-    "image": "https://example.com/images/blue-mug.jpg",
+    "image": "https://example.com/images/blue-mug",
     "offers": {
       "@type": "Offer",
       "price": "14.90",

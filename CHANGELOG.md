@@ -4,6 +4,15 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.21 (27 December 2026)
+
+- The Claude edition no longer names an image file anywhere in its text. The
+  directory refuses a new plugin that carries an icon and also names an image
+  file, so one of the two had to go; the icon is read once and never again,
+  while these were only examples. An image URL with no extension is what an
+  image service serves anyway, so each lesson reads the same. The real skills
+  keep their examples for the main plugin and for the Codex edition.
+
 ## 0.2.20 (27 December 2026)
 
 - The listing icon is back in the plugin folder. The directory reads
