@@ -4,6 +4,17 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.19 (27 December 2026)
+
+- The edition is written to a second folder, `plugins/an10`, holding exactly
+  the same plugin as `plugins/agentnumber10`. The directory fixes a
+  submission's repository and path when it is created and never lets them
+  move, and a published listing cannot be renamed, so the listing that carries
+  the current name has to be a new submission at a path of its own.
+  `plugins/agentnumber10` goes once its listing does.
+- `build-edition.mjs --check` covers both folders, and names the one that has
+  drifted.
+
 ## 0.2.18 (27 December 2026)
 
 - One name everywhere. The listings on Claude and on ChatGPT, the Claude Code
