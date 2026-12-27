@@ -170,12 +170,11 @@ function build(outDir) {
   );
   cpSync(join(editionDir, "README.md"), join(outDir, "README.md"));
 
-  // The listing's icon. Every entry in the directory shows one, and ours was
-  // reported as missing; the rest of this build is text only, so the icon has
-  // to be copied on purpose or it never reaches the edition.
-  const icon = join(sourceDir, ".claude-plugin/icon.png");
-  if (!existsSync(icon)) fail(".claude-plugin/icon.png", "the main plugin has no icon for the edition to carry");
-  cpSync(icon, join(outDir, ".claude-plugin/icon.png"));
+  // No icon, and no other image or font, on purpose. The directory's check
+  // refuses an update whose images differ from the live version's at all, and
+  // the live version has none, so shipping one blocks the release. The listing
+  // gets its icon from the upload in the directory UI instead, which is
+  // reviewed on its own and does not touch the plugin.
 
   // What the edition must not contain.
   for (const file of files(outDir)) {

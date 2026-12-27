@@ -4,6 +4,18 @@ Each entry says what changed for the people using the skills. Versions follow
 semantic versioning; the skills stay at `0.x` while their files and outputs
 settle.
 
+## 0.2.17 (27 December 2026)
+
+- No icon in the plugin, and no other image or font. The directory refuses an
+  update whose images differ from the live version's in any way, and the live
+  version has none, so adding one blocked the release rather than fixing the
+  listing. The listing's icon comes from the upload in the directory UI, which
+  is reviewed separately and does not touch the plugin.
+- The four listing URLs stay. The check calls them unrecognized but says so
+  only to note that Claude Code ignores them at load time: "The plugin
+  directory reads 'privacyPolicyUrl' for the listing... No action needed."
+  Removing them in 0.2.15 was the mistake, not keeping them.
+
 ## 0.2.16 (27 December 2026)
 
 - The listing's name goes back to what the live version has. A plugin that is
